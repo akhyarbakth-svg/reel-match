@@ -21,3 +21,7 @@ python -I render_par.py frames 5 1245               # 5 parallel workers -> MP4 
 ```
 
 `index.html` is deterministic per frame: `frame(f)` draws frame `f`. You can also open it directly in a browser.
+
+## Other reels
+
+- [`reel_mun_bre/`](reel_mun_bre/): Man United 0-4 Brentford (PL MD12, 28 Nov 2026). It reuses `three.min.js`, `logo_mun.png` and `gs_logo.png` from this folder.
