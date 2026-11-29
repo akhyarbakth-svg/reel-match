@@ -1,0 +1,1403 @@
+{
+ "source": "FotMob match 5868148 (Opta data)",
+ "match": "Real Madrid 1-2 Deportivo Alavés, LaLiga round 14, Sat, Nov 28, 2026, 20:00 UTC",
+ "home": "RMA",
+ "away": "ALA",
+ "shots": [
+  {
+   "team": "ALA",
+   "min": 1,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0334,
+   "x": 91.1,
+   "y": 19.304968155399997,
+   "player": "Pablo Ibáñez",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 9,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.1167,
+   "x": 94.9649122793,
+   "y": 40.553571429,
+   "player": "Vinícius Júnior",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 14,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0551,
+   "x": 101.58620689680001,
+   "y": 45.4020382125,
+   "player": "Vinícius Júnior",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 15,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FromCorner",
+   "shotType": "RightFoot",
+   "xg": 0.0503,
+   "x": 97.3771929818,
+   "y": 46.7332484042,
+   "player": "Kylian Mbappé",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ALA",
+   "min": 16,
+   "add": null,
+   "type": "Miss",
+   "situation": "SetPiece",
+   "shotType": "Header",
+   "xg": 0.0459,
+   "x": 96.0263157884,
+   "y": 38.116190478,
+   "player": "Pablo Ibáñez",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ALA",
+   "min": 22,
+   "add": null,
+   "type": "Goal",
+   "situation": "FastBreak",
+   "shotType": "LeftFoot",
+   "xg": 0.125,
+   "x": 91.9,
+   "y": 25.938437500000003,
+   "player": "Toni Martínez",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 25,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.1033,
+   "x": 96.50877192889999,
+   "y": 30.797499999999996,
+   "player": "Jude Bellingham",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ALA",
+   "min": 30,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0455,
+   "x": 91.4,
+   "y": 27.194285714000003,
+   "player": "Pablo Ibáñez",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 31,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0214,
+   "x": 77.1917475744,
+   "y": 39.208809525,
+   "player": "Aurélien Tchouaméni",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 34,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.3272,
+   "x": 98.0526315785,
+   "y": 29.883809522,
+   "player": "Jude Bellingham",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 35,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0522,
+   "x": 91.3,
+   "y": 43.9307006322,
+   "player": "Vinícius Júnior",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 35,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0253,
+   "x": 92.7,
+   "y": 47.4338853472,
+   "player": "Marc Cucurella",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 36,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0206,
+   "x": 80.345145632,
+   "y": 22.387770704599998,
+   "player": "Federico Valverde",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ALA",
+   "min": 38,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
+   "shotType": "RightFoot",
+   "xg": 0.0258,
+   "x": 86.5676470584,
+   "y": 21.2667515958,
+   "player": "Toni Martínez",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 40,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0327,
+   "x": 88.1779411764,
+   "y": 46.6631847099,
+   "player": "Jude Bellingham",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 43,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.1031,
+   "x": 89.9,
+   "y": 31.1025,
+   "player": "Kylian Mbappé",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 47,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.028,
+   "x": 90.4,
+   "y": 48.554904456,
+   "player": "Vinícius Júnior",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 55,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
+   "shotType": "RightFoot",
+   "xg": 0.0558,
+   "x": 90.7,
+   "y": 45.2619108239,
+   "player": "Kylian Mbappé",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ALA",
+   "min": 58,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FromCorner",
+   "shotType": "LeftFoot",
+   "xg": 0.1654,
+   "x": 98.6315789471,
+   "y": 30.645,
+   "player": "Pablo Ibáñez",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ALA",
+   "min": 61,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.8124,
+   "x": 102.155172414,
+   "y": 34.38125,
+   "player": "Ángel Pérez",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 62,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0759,
+   "x": 98.8245614033,
+   "y": 23.2285350362,
+   "player": "Bernardo Silva",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 68,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.1418,
+   "x": 103.3879310346,
+   "y": 39.124761905999996,
+   "player": "Carlos Espí",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 69,
+   "add": null,
+   "type": "Goal",
+   "situation": "FromCorner",
+   "shotType": "LeftFoot",
+   "xg": 0.0894,
+   "x": 94.8684210512,
+   "y": 41.7146875,
+   "player": "Kylian Mbappé",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 76,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0365,
+   "x": 86.24558823480001,
+   "y": 44.7014012695,
+   "player": "Jude Bellingham",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 76,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0457,
+   "x": 90,
+   "y": 22.878216564699997,
+   "player": "Federico Valverde",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ALA",
+   "min": 77,
+   "add": null,
+   "type": "Miss",
+   "situation": "FastBreak",
+   "shotType": "RightFoot",
+   "xg": 0.0115,
+   "x": 32.7635922304,
+   "y": 43.3001273835,
+   "player": "Toni Martínez",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 79,
+   "add": null,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.1612,
+   "x": 102.53448275880001,
+   "y": 38.284285716,
+   "player": "Jude Bellingham",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 82,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0313,
+   "x": 96.50877192889999,
+   "y": 47.854267513,
+   "player": "Kylian Mbappé",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 83,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.0547,
+   "x": 94.675438595,
+   "y": 37.2025,
+   "player": "Carlos Espí",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 84,
+   "add": null,
+   "type": "Post",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.0699,
+   "x": 96.4122807008,
+   "y": 35.0675,
+   "player": "Carlos Espí",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 90,
+   "add": 1,
+   "type": "AttemptSaved",
+   "situation": "FromCorner",
+   "shotType": "RightFoot",
+   "xg": 0.0279,
+   "x": 85.6014705876,
+   "y": 25.071250000000003,
+   "player": "Federico Valverde",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "RMA",
+   "min": 90,
+   "add": 4,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.208,
+   "x": 96.7017543851,
+   "y": 36.135000000000005,
+   "player": "Carlos Espí",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  }
+ ],
+ "momentum": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   -8
+  ],
+  [
+   2,
+   -3
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   4,
+   30
+  ],
+  [
+   5,
+   41
+  ],
+  [
+   6,
+   52
+  ],
+  [
+   7,
+   43
+  ],
+  [
+   8,
+   38
+  ],
+  [
+   9,
+   100
+  ],
+  [
+   10,
+   100
+  ],
+  [
+   11,
+   100
+  ],
+  [
+   12,
+   8
+  ],
+  [
+   13,
+   3
+  ],
+  [
+   14,
+   41
+  ],
+  [
+   15,
+   57
+  ],
+  [
+   16,
+   30
+  ],
+  [
+   17,
+   3
+  ],
+  [
+   18,
+   0
+  ],
+  [
+   19,
+   19
+  ],
+  [
+   20,
+   43
+  ],
+  [
+   21,
+   5
+  ],
+  [
+   22,
+   8
+  ],
+  [
+   23,
+   5
+  ],
+  [
+   24,
+   27
+  ],
+  [
+   25,
+   41
+  ],
+  [
+   26,
+   52
+  ],
+  [
+   27,
+   43
+  ],
+  [
+   28,
+   24
+  ],
+  [
+   29,
+   -3
+  ],
+  [
+   30,
+   -11
+  ],
+  [
+   31,
+   -5
+  ],
+  [
+   32,
+   5
+  ],
+  [
+   33,
+   16
+  ],
+  [
+   34,
+   100
+  ],
+  [
+   35,
+   100
+  ],
+  [
+   36,
+   100
+  ],
+  [
+   37,
+   19
+  ],
+  [
+   38,
+   11
+  ],
+  [
+   39,
+   35
+  ],
+  [
+   40,
+   84
+  ],
+  [
+   41,
+   76
+  ],
+  [
+   42,
+   43
+  ],
+  [
+   43,
+   54
+  ],
+  [
+   44,
+   54
+  ],
+  [
+   45,
+   87
+  ],
+  [
+   45.5,
+   27
+  ],
+  [
+   46,
+   5
+  ],
+  [
+   47,
+   43
+  ],
+  [
+   48,
+   33
+  ],
+  [
+   49,
+   22
+  ],
+  [
+   50,
+   33
+  ],
+  [
+   51,
+   43
+  ],
+  [
+   52,
+   62
+  ],
+  [
+   53,
+   41
+  ],
+  [
+   54,
+   62
+  ],
+  [
+   55,
+   68
+  ],
+  [
+   56,
+   41
+  ],
+  [
+   57,
+   -11
+  ],
+  [
+   58,
+   -73
+  ],
+  [
+   59,
+   -68
+  ],
+  [
+   60,
+   -49
+  ],
+  [
+   61,
+   -68
+  ],
+  [
+   62,
+   -46
+  ],
+  [
+   63,
+   -24
+  ],
+  [
+   64,
+   49
+  ],
+  [
+   65,
+   22
+  ],
+  [
+   66,
+   22
+  ],
+  [
+   67,
+   33
+  ],
+  [
+   68,
+   98
+  ],
+  [
+   69,
+   100
+  ],
+  [
+   70,
+   100
+  ],
+  [
+   71,
+   100
+  ],
+  [
+   72,
+   60
+  ],
+  [
+   73,
+   81
+  ],
+  [
+   74,
+   65
+  ],
+  [
+   75,
+   22
+  ],
+  [
+   76,
+   27
+  ],
+  [
+   77,
+   27
+  ],
+  [
+   78,
+   49
+  ],
+  [
+   79,
+   98
+  ],
+  [
+   80,
+   100
+  ],
+  [
+   81,
+   92
+  ],
+  [
+   82,
+   54
+  ],
+  [
+   83,
+   84
+  ],
+  [
+   84,
+   100
+  ],
+  [
+   85,
+   90
+  ],
+  [
+   86,
+   87
+  ],
+  [
+   87,
+   49
+  ],
+  [
+   88,
+   33
+  ],
+  [
+   89,
+   5
+  ],
+  [
+   90,
+   38
+  ],
+  [
+   90.5,
+   58
+  ],
+  [
+   90.75,
+   0
+  ]
+ ],
+ "events": [
+  {
+   "type": "added",
+   "min": 45,
+   "minutes": 1
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 45,
+   "team": "RMA",
+   "player": "José Mourinho",
+   "reason": "Dissent"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 74,
+   "team": "RMA",
+   "player": "Ibrahima Konaté",
+   "reason": null
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 74,
+   "team": "ALA",
+   "player": "Antonio Sivera",
+   "reason": null
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 74,
+   "team": "RMA",
+   "player": "Jude Bellingham",
+   "reason": "Dissent"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 75,
+   "team": "ALA",
+   "player": "Selu Diallo",
+   "reason": "Foul"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 78,
+   "team": "ALA",
+   "player": "Jonny Otto",
+   "reason": "Foul"
+  },
+  {
+   "type": "var",
+   "min": 86,
+   "team": "RMA",
+   "player": "Jude Bellingham",
+   "decision": [
+    "Penalty cancelled"
+   ]
+  },
+  {
+   "type": "card",
+   "card": "YellowRed",
+   "min": 88,
+   "team": "RMA",
+   "player": "Jude Bellingham",
+   "reason": "Simulation"
+  },
+  {
+   "type": "added",
+   "min": 90,
+   "minutes": 5
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 90,
+   "team": "RMA",
+   "player": "Bernardo Silva",
+   "reason": null
+  }
+ ],
+ "stats": {
+  "All": {
+   "BallPossesion": [
+    74,
+    26
+   ],
+   "expected_goals": [
+    "1.93",
+    "1.26"
+   ],
+   "total_shots": [
+    24,
+    8
+   ],
+   "ShotsOnTarget": [
+    7,
+    2
+   ],
+   "touches_opp_box": [
+    74,
+    17
+   ],
+   "big_chance": [
+    4,
+    2
+   ],
+   "big_chance_missed_title": [
+    4,
+    0
+   ],
+   "accurate_passes": [
+    "589 (90%)",
+    "159 (68%)"
+   ],
+   "yellow_cards": [
+    2,
+    3
+   ],
+   "corners": [
+    13,
+    1
+   ],
+   "ShotsOffTarget": [
+    9,
+    3
+   ],
+   "blocked_shots": [
+    8,
+    3
+   ],
+   "shots_woodwork": [
+    1,
+    0
+   ],
+   "shots_inside_box": [
+    19,
+    6
+   ],
+   "shots_outside_box": [
+    5,
+    2
+   ],
+   "expected_goals_open_play": [
+    "1.50",
+    "1.05"
+   ],
+   "expected_goals_set_play": [
+    "0.43",
+    "0.21"
+   ],
+   "expected_goals_non_penalty": [
+    "1.93",
+    "1.26"
+   ],
+   "expected_goals_on_target": [
+    "1.69",
+    "1.54"
+   ],
+   "passes": [
+    652,
+    234
+   ],
+   "own_half_passes": [
+    146,
+    77
+   ],
+   "opposition_half_passes": [
+    443,
+    82
+   ],
+   "long_balls_accurate": [
+    "39 (78%)",
+    "17 (30%)"
+   ],
+   "accurate_crosses": [
+    "8 (19%)",
+    "3 (60%)"
+   ],
+   "player_throws": [
+    20,
+    16
+   ],
+   "Offsides": [
+    4,
+    1
+   ],
+   "matchstats.headers.tackles": [
+    24,
+    20
+   ],
+   "interceptions": [
+    8,
+    7
+   ],
+   "shot_blocks": [
+    3,
+    8
+   ],
+   "clearances": [
+    21,
+    53
+   ],
+   "keeper_saves": [
+    0,
+    6
+   ],
+   "duel_won": [
+    74,
+    48
+   ],
+   "ground_duels_won": [
+    "62 (64%)",
+    "35 (36%)"
+   ],
+   "aerials_won": [
+    "12 (48%)",
+    "13 (52%)"
+   ],
+   "dribbles_succeeded": [
+    "27 (73%)",
+    "7 (44%)"
+   ],
+   "red_cards": [
+    1,
+    0
+   ],
+   "fouls": [
+    9,
+    11
+   ]
+  },
+  "FirstHalf": {
+   "BallPossesion": [
+    75,
+    25
+   ],
+   "expected_goals": [
+    "0.91",
+    "0.28"
+   ],
+   "total_shots": [
+    11,
+    5
+   ],
+   "ShotsOnTarget": [
+    3,
+    1
+   ],
+   "touches_opp_box": [
+    29,
+    6
+   ],
+   "big_chance": [
+    2,
+    1
+   ],
+   "big_chance_missed_title": [
+    2,
+    0
+   ],
+   "accurate_passes": [
+    "322 (91%)",
+    "88 (72%)"
+   ],
+   "yellow_cards": [
+    0,
+    0
+   ],
+   "corners": [
+    5,
+    0
+   ],
+   "ShotsOffTarget": [
+    4,
+    2
+   ],
+   "blocked_shots": [
+    4,
+    2
+   ],
+   "shots_woodwork": [
+    0,
+    0
+   ],
+   "shots_inside_box": [
+    8,
+    4
+   ],
+   "shots_outside_box": [
+    3,
+    1
+   ],
+   "expected_goals_open_play": [
+    "0.75",
+    "0.23"
+   ],
+   "expected_goals_set_play": [
+    "0.15",
+    "0.05"
+   ],
+   "expected_goals_non_penalty": [
+    "0.91",
+    "0.28"
+   ],
+   "expected_goals_on_target": [
+    "1.01",
+    "0.55"
+   ],
+   "passes": [
+    354,
+    122
+   ],
+   "own_half_passes": [
+    87,
+    46
+   ],
+   "opposition_half_passes": [
+    235,
+    42
+   ],
+   "long_balls_accurate": [
+    "23 (82%)",
+    "11 (39%)"
+   ],
+   "accurate_crosses": [
+    "3 (20%)",
+    "1 (50%)"
+   ],
+   "player_throws": [
+    8,
+    9
+   ],
+   "Offsides": [
+    3,
+    0
+   ],
+   "matchstats.headers.tackles": [
+    11,
+    13
+   ],
+   "interceptions": [
+    4,
+    0
+   ],
+   "shot_blocks": [
+    2,
+    4
+   ],
+   "clearances": [
+    10,
+    23
+   ],
+   "keeper_saves": [
+    0,
+    3
+   ],
+   "duel_won": [
+    31,
+    28
+   ],
+   "ground_duels_won": [
+    "28 (56%)",
+    "22 (44%)"
+   ],
+   "aerials_won": [
+    "3 (33%)",
+    "6 (67%)"
+   ],
+   "dribbles_succeeded": [
+    "13 (65%)",
+    "5 (56%)"
+   ],
+   "red_cards": [
+    0,
+    0
+   ],
+   "fouls": [
+    4,
+    4
+   ]
+  },
+  "SecondHalf": {
+   "BallPossesion": [
+    74,
+    26
+   ],
+   "expected_goals": [
+    "1.03",
+    "0.99"
+   ],
+   "total_shots": [
+    13,
+    3
+   ],
+   "ShotsOnTarget": [
+    4,
+    1
+   ],
+   "touches_opp_box": [
+    45,
+    11
+   ],
+   "big_chance": [
+    2,
+    1
+   ],
+   "big_chance_missed_title": [
+    2,
+    0
+   ],
+   "accurate_passes": [
+    "267 (90%)",
+    "71 (63%)"
+   ],
+   "yellow_cards": [
+    2,
+    3
+   ],
+   "corners": [
+    8,
+    1
+   ],
+   "ShotsOffTarget": [
+    5,
+    1
+   ],
+   "blocked_shots": [
+    4,
+    1
+   ],
+   "shots_woodwork": [
+    1,
+    0
+   ],
+   "shots_inside_box": [
+    11,
+    2
+   ],
+   "shots_outside_box": [
+    2,
+    1
+   ],
+   "expected_goals_open_play": [
+    "0.75",
+    "0.82"
+   ],
+   "expected_goals_set_play": [
+    "0.28",
+    "0.17"
+   ],
+   "expected_goals_non_penalty": [
+    "1.03",
+    "0.99"
+   ],
+   "expected_goals_on_target": [
+    "0.68",
+    "0.99"
+   ],
+   "passes": [
+    298,
+    112
+   ],
+   "own_half_passes": [
+    59,
+    31
+   ],
+   "opposition_half_passes": [
+    208,
+    40
+   ],
+   "long_balls_accurate": [
+    "16 (73%)",
+    "6 (21%)"
+   ],
+   "accurate_crosses": [
+    "5 (19%)",
+    "2 (67%)"
+   ],
+   "player_throws": [
+    12,
+    7
+   ],
+   "Offsides": [
+    1,
+    1
+   ],
+   "matchstats.headers.tackles": [
+    13,
+    7
+   ],
+   "interceptions": [
+    4,
+    7
+   ],
+   "shot_blocks": [
+    1,
+    4
+   ],
+   "clearances": [
+    11,
+    30
+   ],
+   "keeper_saves": [
+    0,
+    3
+   ],
+   "duel_won": [
+    43,
+    20
+   ],
+   "ground_duels_won": [
+    "34 (72%)",
+    "13 (28%)"
+   ],
+   "aerials_won": [
+    "9 (56%)",
+    "7 (44%)"
+   ],
+   "dribbles_succeeded": [
+    "14 (82%)",
+    "2 (29%)"
+   ],
+   "red_cards": [
+    1,
+    0
+   ],
+   "fouls": [
+    5,
+    7
+   ]
+  }
+ }
+}

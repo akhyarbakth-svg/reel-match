@@ -21,3 +21,7 @@ python -I render_par.py frames 5 1245               # 5 parallel workers -> MP4 
 ```
 
 `index.html` is deterministic per frame: `frame(f)` draws frame `f`. You can also open it directly in a browser.
+
+## Other reels
+
+- [`rma_ala/`](rma_ala/): Real Madrid 1-2 Alavés, LaLiga MD14, 28 Nov 2026.
