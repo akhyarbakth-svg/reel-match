@@ -1,456 +1,456 @@
 {
- "source": "FotMob match 5795498 (Opta data)",
- "match": "Chelsea 2-0 Manchester United, Premier League round 9, Sat, Oct 31, 2026, 12:30 UTC",
- "home": "CHE",
- "away": "MUN",
+ "source": "FotMob match 5868143 (Opta data)",
+ "match": "Deportivo A Coruña 1-5 Barcelona, LaLiga round 14, Sun, Nov 29, 2026, 15:15 UTC",
+ "home": "DEP",
+ "away": "BAR",
  "shots": [
   {
-   "team": "CHE",
-   "min": 8,
+   "team": "BAR",
+   "min": 2,
    "add": null,
-   "type": "Miss",
+   "type": "Goal",
    "situation": "RegularPlay",
    "shotType": "LeftFoot",
-   "xg": 0.015,
-   "x": 78.7684466032,
-   "y": 20.4960509585,
-   "player": "Estêvão",
+   "xg": 0.0166,
+   "x": 91.1,
+   "y": 16.502420383399997,
+   "player": "Lamine Yamal",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "DEP",
+   "min": 4,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
+   "shotType": "RightFoot",
+   "xg": 0.3888,
+   "x": 86.4602941172,
+   "y": 37.78,
+   "player": "Yeremay Hernández",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "DEP",
+   "min": 6,
+   "add": null,
+   "type": "Miss",
+   "situation": "SetPiece",
+   "shotType": "Header",
+   "xg": 0.0272,
+   "x": 90.1,
+   "y": 25.302500000000002,
+   "player": "Pierre-Emerick Aubameyang",
    "onTarget": false,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "MUN",
+   "team": "BAR",
    "min": 9,
    "add": null,
-   "type": "Miss",
-   "situation": "RegularPlay",
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
    "shotType": "LeftFoot",
-   "xg": 0.0402,
-   "x": 82.7101941752,
-   "y": 42.2928125,
-   "player": "Andrey Santos",
-   "onTarget": false,
+   "xg": 0.0337,
+   "x": 89.9,
+   "y": 22.177579621699998,
+   "player": "Lamine Yamal",
+   "onTarget": true,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "MUN",
+   "team": "DEP",
+   "min": 9,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.5569,
+   "x": 93.6,
+   "y": 38.032142859000004,
+   "player": "Pierre-Emerick Aubameyang",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 11,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.128,
+   "x": 91.3,
+   "y": 38.620476192,
+   "player": "Dani Olmo",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "DEP",
    "min": 14,
    "add": null,
    "type": "AttemptSaved",
-   "situation": "FromCorner",
-   "shotType": "LeftFoot",
-   "xg": 0.0198,
-   "x": 77.9800970888,
-   "y": 36.97375,
-   "player": "Carlos Baleba",
-   "onTarget": true,
-   "blocked": true,
-   "ownGoal": false
-  },
-  {
-   "team": "CHE",
-   "min": 15,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "FastBreak",
-   "shotType": "LeftFoot",
-   "xg": 0.0394,
-   "x": 92.1,
-   "y": 18.604331212399998,
-   "player": "Pedro Neto",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.1725,
+   "x": 99.59482758659999,
+   "y": 30.267999999999997,
+   "player": "Bil Nsongo",
    "onTarget": true,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "MUN",
+   "team": "BAR",
    "min": 19,
    "add": null,
-   "type": "Miss",
-   "situation": "FastBreak",
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
    "shotType": "LeftFoot",
-   "xg": 0.3007,
-   "x": 94.2894736826,
-   "y": 41.5990625,
-   "player": "Bruno Fernandes",
+   "xg": 0.0157,
+   "x": 96.9912280694,
+   "y": 17.343184715,
+   "player": "Lamine Yamal",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 20,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.1074,
+   "x": 97.4736842099,
+   "y": 34.915000000000006,
+   "player": "Dani Olmo",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 25,
+   "add": null,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "LeftFoot",
+   "xg": 0.042,
+   "x": 84.9573529404,
+   "y": 37.864047621,
+   "player": "João Cancelo",
    "onTarget": false,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "CHE",
-   "min": 22,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "RegularPlay",
-   "shotType": "RightFoot",
-   "xg": 0.0352,
-   "x": 97.570175438,
-   "y": 18.2540127409,
-   "player": "Josh Acheampong",
-   "onTarget": true,
-   "blocked": true,
-   "ownGoal": false
-  },
-  {
-   "team": "CHE",
-   "min": 22,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "FromCorner",
-   "shotType": "Header",
-   "xg": 0.0731,
-   "x": 95.9298245603,
-   "y": 32.70374999999999,
-   "player": "Wesley Fofana",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "MUN",
-   "min": 30,
+   "team": "BAR",
+   "min": 28,
    "add": null,
    "type": "AttemptSaved",
    "situation": "RegularPlay",
    "shotType": "LeftFoot",
-   "xg": 0.0274,
-   "x": 84.3995145632,
-   "y": 22.808152870399997,
-   "player": "Amad Diallo",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "MUN",
-   "min": 30,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "RegularPlay",
-   "shotType": "RightFoot",
-   "xg": 0.1594,
-   "x": 97.1842105256,
+   "xg": 0.1117,
+   "x": 87.21176470559999,
    "y": 30.797499999999996,
-   "player": "Matheus Cunha",
+   "player": "Lamine Yamal",
    "onTarget": true,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "MUN",
+   "team": "BAR",
    "min": 31,
    "add": null,
    "type": "AttemptSaved",
-   "situation": "FromCorner",
+   "situation": "RegularPlay",
    "shotType": "RightFoot",
-   "xg": 0.0189,
-   "x": 96.9912280694,
-   "y": 20.2858598756,
-   "player": "Bruno Fernandes",
+   "xg": 0.0437,
+   "x": 96.3157894727,
+   "y": 50.3765605078,
+   "player": "Raphinha",
    "onTarget": true,
-   "blocked": true,
+   "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "MUN",
-   "min": 32,
+   "team": "BAR",
+   "min": 31,
    "add": null,
    "type": "Miss",
-   "situation": "RegularPlay",
-   "shotType": "RightFoot",
-   "xg": 0.0948,
-   "x": 101.4913793106,
-   "y": 21.9673885388,
-   "player": "Amad Diallo",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.0331,
+   "x": 100.8275862072,
+   "y": 25.418125,
+   "player": "Eric García",
    "onTarget": false,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "MUN",
-   "min": 38,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "RegularPlay",
-   "shotType": "LeftFoot",
-   "xg": 0.1264,
-   "x": 95.15789473550001,
-   "y": 25.7071875,
-   "player": "Amad Diallo",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "CHE",
-   "min": 42,
+   "team": "BAR",
+   "min": 37,
    "add": null,
    "type": "AttemptSaved",
    "situation": "FromCorner",
    "shotType": "Header",
-   "xg": 0.0607,
-   "x": 96.9912280694,
-   "y": 32.39875,
-   "player": "Wesley Fofana",
+   "xg": 0.1423,
+   "x": 98.7280701752,
+   "y": 34.38125,
+   "player": "Pau Cubarsí",
    "onTarget": true,
-   "blocked": true,
-   "ownGoal": false
-  },
-  {
-   "team": "MUN",
-   "min": 43,
-   "add": null,
-   "type": "Miss",
-   "situation": "FastBreak",
-   "shotType": "LeftFoot",
-   "xg": 0.3004,
-   "x": 93.4,
-   "y": 26.343125,
-   "player": "Amad Diallo",
-   "onTarget": false,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "CHE",
+   "team": "BAR",
    "min": 44,
    "add": null,
    "type": "Miss",
    "situation": "RegularPlay",
    "shotType": "LeftFoot",
-   "xg": 0.0317,
-   "x": 102.3448275864,
-   "y": 47.714140124400004,
-   "player": "Pedro Neto",
+   "xg": 0.105,
+   "x": 93.4,
+   "y": 41.772499999999994,
+   "player": "Raphinha",
    "onTarget": false,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "CHE",
+   "team": "BAR",
    "min": 45,
-   "add": 0,
-   "type": "AttemptSaved",
-   "situation": "FastBreak",
-   "shotType": "RightFoot",
-   "xg": 0.0271,
-   "x": 96.4122807008,
-   "y": 19.9355414041,
-   "player": "Estêvão",
-   "onTarget": true,
+   "add": 1,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.119,
+   "x": 100.06896551759999,
+   "y": 37.78,
+   "player": "Eric García",
+   "onTarget": false,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "CHE",
+   "team": "BAR",
+   "min": 45,
+   "add": 3,
+   "type": "Miss",
+   "situation": "SetPiece",
+   "shotType": "RightFoot",
+   "xg": 0.325,
+   "x": 101.8706896554,
+   "y": 29.211428570000002,
+   "player": "Eric García",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
    "min": 50,
    "add": null,
    "type": "Goal",
    "situation": "RegularPlay",
-   "shotType": "LeftFoot",
-   "xg": 0.6525,
-   "x": 97.2807017537,
-   "y": 38.032142859000004,
-   "player": "Morgan Rogers",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "CHE",
-   "min": 51,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "FastBreak",
    "shotType": "Header",
-   "xg": 0.1408,
-   "x": 97.570175438,
-   "y": 36.2875,
-   "player": "Pedro Neto",
+   "xg": 0.2513,
+   "x": 97.0877192975,
+   "y": 33.2375,
+   "player": "Raphinha",
    "onTarget": true,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "CHE",
-   "min": 64,
-   "add": null,
-   "type": "Goal",
-   "situation": "Penalty",
-   "shotType": "LeftFoot",
-   "xg": 0.7884,
-   "x": 94,
-   "y": 34,
-   "player": "Cole Palmer",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "CHE",
-   "min": 67,
+   "team": "BAR",
+   "min": 57,
    "add": null,
    "type": "Miss",
    "situation": "RegularPlay",
-   "shotType": "LeftFoot",
-   "xg": 0.017,
-   "x": 89.1,
-   "y": 19.2349044611,
-   "player": "Estêvão",
+   "shotType": "RightFoot",
+   "xg": 0.025,
+   "x": 102.8189655174,
+   "y": 21.1266242072,
+   "player": "Raphinha",
    "onTarget": false,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "CHE",
-   "min": 69,
+   "team": "BAR",
+   "min": 71,
    "add": null,
    "type": "AttemptSaved",
-   "situation": "FromCorner",
+   "situation": "FreeKick",
    "shotType": "LeftFoot",
-   "xg": 0.0186,
-   "x": 81.80922330160001,
-   "y": 45.8924840726,
-   "player": "Josh Acheampong",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "CHE",
-   "min": 79,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "RegularPlay",
-   "shotType": "LeftFoot",
-   "xg": 0.0689,
-   "x": 91.5,
-   "y": 26.4009375,
-   "player": "Estêvão",
+   "xg": 0.0342,
+   "x": 74.6014563128,
+   "y": 37.58375000000001,
+   "player": "Raphinha",
    "onTarget": true,
    "blocked": true,
    "ownGoal": false
   },
   {
-   "team": "CHE",
+   "team": "BAR",
+   "min": 73,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0589,
+   "x": 89.8,
+   "y": 43.720509549300004,
+   "player": "Anthony Gordon",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 74,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0666,
+   "x": 86.24558823480001,
+   "y": 36.440000000000005,
+   "player": "Lamine Yamal",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "DEP",
+   "min": 75,
+   "add": null,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "RightFoot",
+   "xg": 0.0201,
+   "x": 93.6,
+   "y": 20.706242041399996,
+   "player": "Pierre-Emerick Aubameyang",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
    "min": 80,
    "add": null,
    "type": "Miss",
-   "situation": "FromCorner",
-   "shotType": "LeftFoot",
-   "xg": 0.0254,
-   "x": 86.0308823524,
-   "y": 26.4009375,
-   "player": "Cole Palmer",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0521,
+   "x": 83.94902912639999,
+   "y": 26.6321875,
+   "player": "Anthony Gordon",
    "onTarget": false,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "MUN",
-   "min": 84,
+   "team": "BAR",
+   "min": 82,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
+   "shotType": "RightFoot",
+   "xg": 0.1022,
+   "x": 99.01754385950001,
+   "y": 45.1217834353,
+   "player": "Anthony Gordon",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 83,
    "add": null,
    "type": "AttemptSaved",
    "situation": "RegularPlay",
    "shotType": "RightFoot",
-   "xg": 0.0225,
-   "x": 75.7276699048,
-   "y": 32.70374999999999,
-   "player": "Joshua Zirkzee",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "CHE",
-   "min": 84,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "RegularPlay",
-   "shotType": "LeftFoot",
-   "xg": 0.0243,
-   "x": 87.7485294116,
-   "y": 18.884585989599998,
-   "player": "Estêvão",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "CHE",
-   "min": 85,
-   "add": null,
-   "type": "AttemptSaved",
-   "situation": "RegularPlay",
-   "shotType": "LeftFoot",
-   "xg": 0.0573,
-   "x": 84.85,
-   "y": 28.707142856,
-   "player": "Estêvão",
-   "onTarget": true,
-   "blocked": false,
-   "ownGoal": false
-  },
-  {
-   "team": "MUN",
-   "min": 90,
-   "add": 2,
-   "type": "AttemptSaved",
-   "situation": "RegularPlay",
-   "shotType": "RightFoot",
-   "xg": 0.0301,
-   "x": 99.6896551728,
-   "y": 18.4642038238,
-   "player": "Joshua Zirkzee",
+   "xg": 0.0794,
+   "x": 95.54385964789999,
+   "y": 22.878216564699997,
+   "player": "Anthony Gordon",
    "onTarget": true,
    "blocked": true,
    "ownGoal": false
   },
   {
-   "team": "MUN",
-   "min": 90,
-   "add": 2,
-   "type": "AttemptSaved",
-   "situation": "FromCorner",
-   "shotType": "LeftFoot",
-   "xg": 0.0249,
-   "x": 82.1470873792,
-   "y": 32.3225,
-   "player": "Bryan Mbeumo",
+   "team": "BAR",
+   "min": 83,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.255,
+   "x": 98.535087719,
+   "y": 34.4575,
+   "player": "Raphinha",
    "onTarget": true,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "CHE",
-   "min": 90,
-   "add": 3,
-   "type": "Miss",
-   "situation": "RegularPlay",
-   "shotType": "LeftFoot",
-   "xg": 0.0845,
-   "x": 89.6,
-   "y": 36.05875,
-   "player": "Cole Palmer",
-   "onTarget": false,
+   "team": "DEP",
+   "min": 86,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
+   "shotType": "RightFoot",
+   "xg": 0.0992,
+   "x": 93.6,
+   "y": 21.617070067300002,
+   "player": "Zakaria Eddahchouri",
+   "onTarget": true,
    "blocked": false,
    "ownGoal": false
   },
   {
-   "team": "CHE",
+   "team": "DEP",
+   "min": 87,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.0527,
+   "x": 96.2192982446,
+   "y": 31.48375,
+   "player": "Zakaria Eddahchouri",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
    "min": 90,
-   "add": 9,
-   "type": "Miss",
+   "add": 1,
+   "type": "Goal",
    "situation": "RegularPlay",
    "shotType": "LeftFoot",
-   "xg": 0.5091,
-   "x": 97.95614035039999,
-   "y": 37.50750000000001,
-   "player": "Valentín Barco",
-   "onTarget": false,
+   "xg": 0.8042,
+   "x": 100.8275862072,
+   "y": 33.8475,
+   "player": "Raphinha",
+   "onTarget": true,
    "blocked": false,
    "ownGoal": false
   }
@@ -462,371 +462,371 @@
   ],
   [
    1,
-   -27
+   0
   ],
   [
    2,
-   -33
+   -11
   ],
   [
    3,
-   -33
+   -27
   ],
   [
    4,
-   -5
-  ],
-  [
-   5,
-   38
-  ],
-  [
-   6,
-   33
-  ],
-  [
-   7,
-   -16
-  ],
-  [
-   8,
-   -43
-  ],
-  [
-   9,
-   -92
-  ],
-  [
-   10,
-   -49
-  ],
-  [
-   11,
-   -54
-  ],
-  [
-   12,
-   22
-  ],
-  [
-   13,
-   33
-  ],
-  [
-   14,
-   11
-  ],
-  [
-   15,
-   11
-  ],
-  [
-   16,
-   5
-  ],
-  [
-   17,
-   49
-  ],
-  [
-   18,
-   30
-  ],
-  [
-   19,
-   -24
-  ],
-  [
-   20,
-   -65
-  ],
-  [
-   21,
-   -79
-  ],
-  [
-   22,
-   27
-  ],
-  [
-   23,
-   19
-  ],
-  [
-   24,
-   22
-  ],
-  [
-   25,
-   -52
-  ],
-  [
-   26,
-   -43
-  ],
-  [
-   27,
-   -30
-  ],
-  [
-   28,
-   -8
-  ],
-  [
-   29,
-   5
-  ],
-  [
-   30,
-   -100
-  ],
-  [
-   31,
-   -100
-  ],
-  [
-   32,
-   -100
-  ],
-  [
-   33,
-   -5
-  ],
-  [
-   34,
-   -76
-  ],
-  [
-   35,
-   -60
-  ],
-  [
-   36,
-   -71
-  ],
-  [
-   37,
    -22
   ],
   [
-   38,
-   -73
+   5,
+   -11
   ],
   [
-   39,
-   -57
+   6,
+   30
   ],
   [
-   40,
-   -30
+   7,
+   30
   ],
   [
-   41,
-   27
+   8,
+   30
   ],
   [
-   42,
-   46
-  ],
-  [
-   43,
-   -19
-  ],
-  [
-   44,
-   -8
-  ],
-  [
-   45,
-   -38
-  ],
-  [
-   45.5,
-   -3
-  ],
-  [
-   46,
-   27
-  ],
-  [
-   47,
-   38
-  ],
-  [
-   48,
-   38
-  ],
-  [
-   49,
-   22
-  ],
-  [
-   50,
-   100
-  ],
-  [
-   51,
-   100
-  ],
-  [
-   52,
-   100
-  ],
-  [
-   53,
-   54
-  ],
-  [
-   54,
-   3
-  ],
-  [
-   55,
-   43
-  ],
-  [
-   56,
-   65
-  ],
-  [
-   57,
-   33
-  ],
-  [
-   58,
-   11
-  ],
-  [
-   59,
-   -5
-  ],
-  [
-   60,
-   11
-  ],
-  [
-   61,
-   11
-  ],
-  [
-   62,
-   5
-  ],
-  [
-   63,
-   0
-  ],
-  [
-   64,
-   0
-  ],
-  [
-   65,
-   0
-  ],
-  [
-   66,
-   0
-  ],
-  [
-   67,
-   27
-  ],
-  [
-   68,
-   38
-  ],
-  [
-   69,
-   38
-  ],
-  [
-   70,
-   22
-  ],
-  [
-   71,
-   27
-  ],
-  [
-   72,
-   27
-  ],
-  [
-   73,
-   16
-  ],
-  [
-   74,
-   -54
-  ],
-  [
-   75,
-   -54
-  ],
-  [
-   76,
-   -49
-  ],
-  [
-   77,
-   5
-  ],
-  [
-   78,
-   22
-  ],
-  [
-   79,
-   33
-  ],
-  [
-   80,
-   33
-  ],
-  [
-   81,
-   27
-  ],
-  [
-   82,
-   38
-  ],
-  [
-   83,
-   43
-  ],
-  [
-   84,
-   38
-  ],
-  [
-   85,
+   9,
    49
   ],
   [
-   86,
-   46
+   10,
+   43
   ],
   [
-   87,
-   41
+   11,
+   -16
   ],
   [
-   88,
-   3
+   12,
+   -76
   ],
   [
-   89,
-   16
+   13,
+   -71
   ],
   [
-   90,
+   14,
+   65
+  ],
+  [
+   15,
+   84
+  ],
+  [
+   16,
+   68
+  ],
+  [
+   17,
+   -8
+  ],
+  [
+   18,
+   -54
+  ],
+  [
+   19,
+   -81
+  ],
+  [
+   20,
+   -100
+  ],
+  [
+   21,
+   -100
+  ],
+  [
+   22,
+   -79
+  ],
+  [
+   23,
+   0
+  ],
+  [
+   24,
+   -11
+  ],
+  [
+   25,
+   -33
+  ],
+  [
+   26,
+   -27
+  ],
+  [
+   27,
+   -22
+  ],
+  [
+   28,
+   -38
+  ],
+  [
+   29,
+   -38
+  ],
+  [
+   30,
+   -60
+  ],
+  [
+   31,
+   -87
+  ],
+  [
+   32,
+   -98
+  ],
+  [
+   33,
+   -98
+  ],
+  [
+   34,
+   -22
+  ],
+  [
+   35,
+   -16
+  ],
+  [
+   36,
+   5
+  ],
+  [
+   37,
+   -65
+  ],
+  [
+   38,
+   -65
+  ],
+  [
+   39,
+   -49
+  ],
+  [
+   40,
    11
   ],
   [
+   41,
+   16
+  ],
+  [
+   42,
+   5
+  ],
+  [
+   43,
+   -5
+  ],
+  [
+   44,
+   -54
+  ],
+  [
+   45,
+   -54
+  ],
+  [
+   45.5,
+   -88
+  ],
+  [
+   46,
+   -11
+  ],
+  [
+   47,
+   -16
+  ],
+  [
+   48,
+   -43
+  ],
+  [
+   49,
+   -33
+  ],
+  [
+   50,
+   -65
+  ],
+  [
+   51,
+   -38
+  ],
+  [
+   52,
+   -38
+  ],
+  [
+   53,
+   -11
+  ],
+  [
+   54,
+   -5
+  ],
+  [
+   55,
+   -3
+  ],
+  [
+   56,
+   8
+  ],
+  [
+   57,
+   -24
+  ],
+  [
+   58,
+   -27
+  ],
+  [
+   59,
+   -24
+  ],
+  [
+   60,
+   -3
+  ],
+  [
+   61,
+   -8
+  ],
+  [
+   62,
+   -16
+  ],
+  [
+   63,
+   -22
+  ],
+  [
+   64,
+   -27
+  ],
+  [
+   65,
+   -22
+  ],
+  [
+   66,
+   -11
+  ],
+  [
+   67,
+   -27
+  ],
+  [
+   68,
+   -22
+  ],
+  [
+   69,
+   -49
+  ],
+  [
+   70,
+   -38
+  ],
+  [
+   71,
+   -49
+  ],
+  [
+   72,
+   -27
+  ],
+  [
+   73,
+   -33
+  ],
+  [
+   74,
+   -24
+  ],
+  [
+   75,
+   -16
+  ],
+  [
+   76,
+   -16
+  ],
+  [
+   77,
+   -30
+  ],
+  [
+   78,
+   -49
+  ],
+  [
+   79,
+   -35
+  ],
+  [
+   80,
+   -52
+  ],
+  [
+   81,
+   -30
+  ],
+  [
+   82,
+   -49
+  ],
+  [
+   83,
+   -43
+  ],
+  [
+   84,
+   -49
+  ],
+  [
+   85,
+   0
+  ],
+  [
+   86,
+   43
+  ],
+  [
+   87,
+   57
+  ],
+  [
+   88,
+   35
+  ],
+  [
+   89,
+   19
+  ],
+  [
+   90,
+   -16
+  ],
+  [
    90.5,
-   21
+   -100
   ],
   [
    90.75,
@@ -835,557 +835,497 @@
  ],
  "events": [
   {
-   "type": "var",
-   "min": 34,
-   "team": "MUN",
-   "player": "Matheus Cunha",
-   "decision": [
-    "Goal ruled out",
-    "offside"
-   ]
-  },
-  {
-   "type": "added",
-   "min": 45,
-   "minutes": 2
-  },
-  {
    "type": "card",
    "card": "Yellow",
-   "min": 59,
-   "team": "MUN",
-   "player": "Lisandro Martínez",
+   "min": 5,
+   "team": "BAR",
+   "player": "João Cancelo",
    "reason": "Foul"
   },
   {
    "type": "card",
-   "card": "YellowRed",
-   "min": 63,
-   "team": "MUN",
-   "player": "Lisandro Martínez",
-   "reason": null
-  },
-  {
-   "type": "card",
    "card": "Yellow",
-   "min": 66,
-   "team": "MUN",
-   "player": "Harry Maguire",
+   "min": 8,
+   "team": "DEP",
+   "player": "Antonio Hidalgo",
    "reason": "Dissent"
   },
   {
    "type": "card",
    "card": "Yellow",
-   "min": 70,
-   "team": "MUN",
-   "player": "Kobbie Mainoo",
-   "reason": "Foul"
-  },
-  {
-   "type": "var",
-   "min": 71,
-   "team": "CHE",
-   "player": "Estêvão",
-   "decision": [
-    "Goal ruled out",
-    "offside"
-   ]
-  },
-  {
-   "type": "card",
-   "card": "Yellow",
-   "min": 81,
-   "team": "MUN",
-   "player": "Bryan Mbeumo",
-   "reason": null
-  },
-  {
-   "type": "card",
-   "card": "Yellow",
-   "min": 86,
-   "team": "MUN",
-   "player": "Joshua Zirkzee",
+   "min": 23,
+   "team": "DEP",
+   "player": "Giacomo Quagliata",
    "reason": "Foul"
   },
   {
    "type": "added",
+   "min": 45,
+   "minutes": 3
+  },
+  {
+   "type": "added",
    "min": 90,
-   "minutes": 10
+   "minutes": 3
   },
   {
    "type": "card",
    "card": "Yellow",
    "min": 90,
-   "team": "CHE",
-   "player": "Mike Penders",
-   "reason": "Time wasting"
+   "team": "BAR",
+   "player": "Lamine Yamal",
+   "reason": "Foul"
   }
  ],
  "stats": {
   "All": {
    "BallPossesion": [
-    59,
-    41
+    26,
+    74
    ],
    "expected_goals": [
-    "2.67",
-    "1.17"
+    "1.32",
+    "2.95"
    ],
    "total_shots": [
-    18,
-    12
+    7,
+    23
    ],
    "ShotsOnTarget": [
-    9,
-    5
+    5,
+    12
    ],
    "touches_opp_box": [
-    40,
-    21
+    15,
+    48
    ],
    "big_chance": [
-    4,
-    3
+    3,
+    7
    ],
    "big_chance_missed_title": [
     2,
     3
    ],
    "accurate_passes": [
-    "479 (88%)",
-    "293 (77%)"
+    "185 (71%)",
+    "711 (93%)"
    ],
    "yellow_cards": [
     1,
-    4
+    2
    ],
    "corners": [
-    8,
-    7
+    4,
+    8
    ],
    "ShotsOffTarget": [
-    6,
-    4
-   ],
-   "blocked_shots": [
-    3,
-    3
-   ],
-   "shots_woodwork": [
-    1,
-    1
-   ],
-   "shots_inside_box": [
-    13,
+    2,
     7
    ],
+   "blocked_shots": [
+    0,
+    4
+   ],
+   "shots_woodwork": [
+    0,
+    0
+   ],
+   "shots_inside_box": [
+    6,
+    18
+   ],
    "shots_outside_box": [
-    5,
+    1,
     5
    ],
    "expected_goals_open_play": [
-    "1.70",
-    "1.10"
+    "1.22",
+    "2.26"
    ],
    "expected_goals_set_play": [
-    "0.18",
-    "0.06"
+    "0.10",
+    "0.70"
    ],
    "expected_goals_non_penalty": [
-    "1.88",
-    "1.17"
+    "1.32",
+    "2.95"
    ],
    "expected_goals_on_target": [
-    "2.48",
-    "0.30"
-   ],
-   "physical_metrics_distance_covered": [
-    114761,
-    109269
-   ],
-   "physical_metrics_running": [
-    20996,
-    21519
-   ],
-   "physical_metrics_sprinting": [
-    2940,
-    3027
-   ],
-   "physical_metrics_number_of_sprints": [
-    131,
-    133
+    "1.52",
+    "4.44"
    ],
    "passes": [
-    542,
-    379
+    260,
+    766
    ],
    "own_half_passes": [
-    257,
-    144
+    122,
+    302
    ],
    "opposition_half_passes": [
-    222,
-    149
+    63,
+    409
    ],
    "long_balls_accurate": [
-    "16 (42%)",
-    "13 (30%)"
+    "23 (40%)",
+    "18 (75%)"
    ],
    "accurate_crosses": [
-    "5 (36%)",
-    "3 (23%)"
+    "5 (38%)",
+    "7 (50%)"
    ],
    "player_throws": [
-    16,
-    13
+    18,
+    15
    ],
    "Offsides": [
-    3,
+    1,
     2
    ],
    "matchstats.headers.tackles": [
-    21,
-    22
+    17,
+    20
    ],
    "interceptions": [
-    16,
-    14
-   ],
-   "shot_blocks": [
-    5,
-    2
-   ],
-   "clearances": [
-    11,
-    19
-   ],
-   "keeper_saves": [
-    3,
+    6,
     7
    ],
+   "shot_blocks": [
+    4,
+    0
+   ],
+   "clearances": [
+    23,
+    21
+   ],
+   "keeper_saves": [
+    7,
+    4
+   ],
    "duel_won": [
-    56,
-    42
+    36,
+    49
    ],
    "ground_duels_won": [
-    "46 (58%)",
-    "34 (43%)"
+    "30 (41%)",
+    "43 (59%)"
    ],
    "aerials_won": [
-    "10 (56%)",
-    "8 (44%)"
+    "6 (50%)",
+    "6 (50%)"
    ],
    "dribbles_succeeded": [
-    "5 (31%)",
-    "4 (33%)"
+    "5 (33%)",
+    "10 (63%)"
    ],
    "red_cards": [
     0,
-    1
+    0
    ],
    "fouls": [
-    8,
-    20
+    15,
+    8
    ]
   },
   "FirstHalf": {
    "BallPossesion": [
-    49,
-    51
+    28,
+    72
    ],
    "expected_goals": [
-    "0.28",
-    "1.09"
+    "1.15",
+    "1.22"
    ],
    "total_shots": [
-    7,
-    9
+    4,
+    13
    ],
    "ShotsOnTarget": [
     3,
-    3
+    6
    ],
    "touches_opp_box": [
-    17,
-    18
+    6,
+    23
    ],
    "big_chance": [
-    1,
+    3,
     3
    ],
    "big_chance_missed_title": [
-    1,
-    3
-   ],
-   "accurate_passes": [
-    "175 (83%)",
-    "167 (77%)"
-   ],
-   "yellow_cards": [
-    0,
-    0
-   ],
-   "corners": [
-    3,
-    6
-   ],
-   "ShotsOffTarget": [
-    2,
-    4
-   ],
-   "blocked_shots": [
     2,
     2
    ],
-   "shots_woodwork": [
+   "accurate_passes": [
+    "86 (70%)",
+    "303 (92%)"
+   ],
+   "yellow_cards": [
     1,
+    1
+   ],
+   "corners": [
+    1,
+    7
+   ],
+   "ShotsOffTarget": [
+    1,
+    5
+   ],
+   "blocked_shots": [
+    0,
+    2
+   ],
+   "shots_woodwork": [
+    0,
     0
    ],
    "shots_inside_box": [
-    6,
-    6
+    3,
+    11
    ],
    "shots_outside_box": [
     1,
-    3
+    2
    ],
    "expected_goals_open_play": [
-    "0.15",
-    "1.05"
+    "1.12",
+    "0.56"
    ],
    "expected_goals_set_play": [
-    "0.13",
-    "0.04"
+    "0.03",
+    "0.66"
    ],
    "expected_goals_non_penalty": [
-    "0.28",
-    "1.09"
+    "1.15",
+    "1.22"
    ],
    "expected_goals_on_target": [
-    "0.27",
-    "0.21"
+    "0.82",
+    "1.63"
    ],
    "passes": [
-    211,
-    216
+    123,
+    329
    ],
    "own_half_passes": [
-    90,
-    74
+    45,
+    127
    ],
    "opposition_half_passes": [
-    85,
-    93
+    41,
+    176
    ],
    "long_balls_accurate": [
-    "9 (39%)",
-    "9 (35%)"
+    "8 (33%)",
+    "10 (77%)"
    ],
    "accurate_crosses": [
-    "2 (40%)",
-    "3 (30%)"
+    "3 (43%)",
+    "6 (46%)"
    ],
    "player_throws": [
-    8,
+    9,
     8
    ],
    "Offsides": [
-    1,
-    1
+    0,
+    0
    ],
    "matchstats.headers.tackles": [
-    12,
-    12
+    10,
+    9
    ],
    "interceptions": [
-    12,
-    6
-   ],
-   "shot_blocks": [
-    4,
-    1
-   ],
-   "clearances": [
-    9,
-    11
-   ],
-   "keeper_saves": [
-    1,
+    2,
     3
    ],
+   "shot_blocks": [
+    2,
+    0
+   ],
+   "clearances": [
+    15,
+    14
+   ],
+   "keeper_saves": [
+    4,
+    2
+   ],
    "duel_won": [
-    28,
-    23
+    19,
+    24
    ],
    "ground_duels_won": [
-    "24 (57%)",
-    "18 (43%)"
+    "17 (46%)",
+    "20 (54%)"
    ],
    "aerials_won": [
-    "4 (44%)",
-    "5 (56%)"
+    "2 (33%)",
+    "4 (67%)"
    ],
    "dribbles_succeeded": [
-    "4 (44%)",
-    "3 (43%)"
+    "2 (29%)",
+    "5 (50%)"
    ],
    "red_cards": [
     0,
     0
    ],
    "fouls": [
-    3,
-    8
+    7,
+    5
    ]
   },
   "SecondHalf": {
    "BallPossesion": [
-    67,
-    33
+    25,
+    75
    ],
    "expected_goals": [
-    "2.39",
-    "0.08"
+    "0.17",
+    "1.73"
    ],
    "total_shots": [
-    11,
-    3
+    3,
+    10
    ],
    "ShotsOnTarget": [
-    6,
-    2
+    2,
+    6
    ],
    "touches_opp_box": [
-    23,
-    3
+    9,
+    25
    ],
    "big_chance": [
-    3,
-    0
-   ],
-   "big_chance_missed_title": [
-    1,
-    0
-   ],
-   "accurate_passes": [
-    "304 (92%)",
-    "126 (77%)"
-   ],
-   "yellow_cards": [
-    1,
+    0,
     4
    ],
+   "big_chance_missed_title": [
+    0,
+    1
+   ],
+   "accurate_passes": [
+    "99 (72%)",
+    "408 (93%)"
+   ],
+   "yellow_cards": [
+    0,
+    1
+   ],
    "corners": [
-    5,
+    3,
     1
    ],
    "ShotsOffTarget": [
-    4,
-    0
+    1,
+    2
    ],
    "blocked_shots": [
-    1,
-    1
+    0,
+    2
    ],
    "shots_woodwork": [
     0,
-    1
+    0
    ],
    "shots_inside_box": [
-    7,
-    1
+    3,
+    7
    ],
    "shots_outside_box": [
-    4,
-    2
+    0,
+    3
    ],
    "expected_goals_open_play": [
-    "1.55",
-    "0.05"
+    "0.10",
+    "1.69"
    ],
    "expected_goals_set_play": [
-    "0.04",
-    "0.02"
+    "0.07",
+    "0.03"
    ],
    "expected_goals_non_penalty": [
-    "1.60",
-    "0.08"
+    "0.17",
+    "1.73"
    ],
    "expected_goals_on_target": [
-    "2.21",
-    "0.09"
+    "0.70",
+    "2.80"
    ],
    "passes": [
-    331,
-    163
+    137,
+    437
    ],
    "own_half_passes": [
-    167,
-    70
+    77,
+    175
    ],
    "opposition_half_passes": [
-    137,
-    56
+    22,
+    233
    ],
    "long_balls_accurate": [
-    "7 (47%)",
-    "4 (22%)"
+    "15 (45%)",
+    "8 (73%)"
    ],
    "accurate_crosses": [
-    "3 (33%)",
-    "0 (0%)"
+    "2 (33%)",
+    "1 (100%)"
    ],
    "player_throws": [
-    8,
-    5
+    9,
+    7
    ],
    "Offsides": [
-    2,
-    1
+    1,
+    2
    ],
    "matchstats.headers.tackles": [
-    9,
-    10
+    7,
+    11
    ],
    "interceptions": [
     4,
-    8
-   ],
-   "shot_blocks": [
-    1,
-    1
-   ],
-   "clearances": [
-    2,
-    8
-   ],
-   "keeper_saves": [
-    2,
     4
    ],
+   "shot_blocks": [
+    2,
+    0
+   ],
+   "clearances": [
+    8,
+    7
+   ],
+   "keeper_saves": [
+    3,
+    2
+   ],
    "duel_won": [
-    28,
-    19
+    17,
+    25
    ],
    "ground_duels_won": [
-    "22 (58%)",
-    "16 (42%)"
+    "13 (36%)",
+    "23 (64%)"
    ],
    "aerials_won": [
-    "6 (67%)",
-    "3 (33%)"
+    "4 (67%)",
+    "2 (33%)"
    ],
    "dribbles_succeeded": [
-    "1 (14%)",
-    "1 (20%)"
+    "3 (38%)",
+    "5 (83%)"
    ],
    "red_cards": [
     0,
-    1
+    0
    ],
    "fouls": [
-    5,
-    12
+    8,
+    3
    ]
   }
  }
