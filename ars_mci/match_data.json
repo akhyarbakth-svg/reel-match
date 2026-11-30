@@ -1,0 +1,1390 @@
+{
+ "source": "FotMob match 5795525 (Opta data)",
+ "match": "Arsenal 2-2 Manchester City, Premier League round 12, Sun, Nov 29, 2026, 16:30 UTC",
+ "home": "ARS",
+ "away": "MCI",
+ "shots": [
+  {
+   "team": "ARS",
+   "min": 15,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.197,
+   "x": 102.72413793119999,
+   "y": 27.950714285,
+   "player": "Jurriën Timber",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 15,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0322,
+   "x": 97.95614035039999,
+   "y": 21.687133761599995,
+   "player": "Noni Madueke",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 20,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FromCorner",
+   "shotType": "LeftFoot",
+   "xg": 0.0205,
+   "x": 84.1742718448,
+   "y": 20.84636943,
+   "player": "Noni Madueke",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 27,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.03,
+   "x": 93.7,
+   "y": 30.279999999999998,
+   "player": "Erling Haaland",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 31,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0392,
+   "x": 91,
+   "y": 47.2236942643,
+   "player": "Jérémy Doku",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 32,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0652,
+   "x": 94.09649122639999,
+   "y": 20.3559235699,
+   "player": "Enzo Fernández",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 32,
+   "add": null,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.0357,
+   "x": 95.9298245603,
+   "y": 29.715714284,
+   "player": "Joško Gvardiol",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 34,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.2165,
+   "x": 94.8684210512,
+   "y": 38.368333335,
+   "player": "Erling Haaland",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 37,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0811,
+   "x": 97.1842105256,
+   "y": 23.859108284899996,
+   "player": "Kai Havertz",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 40,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.4284,
+   "x": 100.1637931038,
+   "y": 34.99125,
+   "player": "Kai Havertz",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 44,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0356,
+   "x": 82.4849514568,
+   "y": 40.889761905,
+   "player": "Erling Haaland",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 45,
+   "add": 3,
+   "type": "Miss",
+   "situation": "SetPiece",
+   "shotType": "Header",
+   "xg": 0.0236,
+   "x": 96.4122807008,
+   "y": 41.425625,
+   "player": "Joško Gvardiol",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 48,
+   "add": null,
+   "type": "Goal",
+   "situation": "FastBreak",
+   "shotType": "RightFoot",
+   "xg": 0.1816,
+   "x": 98.14912280659999,
+   "y": 42.639687499999994,
+   "player": "Enzo Fernández",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 51,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0273,
+   "x": 79.55679611760002,
+   "y": 23.5788535077,
+   "player": "Elliot Anderson",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 52,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0284,
+   "x": 78.7684466032,
+   "y": 25.99625,
+   "player": "Enzo Fernández",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 54,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
+   "shotType": "RightFoot",
+   "xg": 0.0918,
+   "x": 89.8,
+   "y": 21.0565605129,
+   "player": "Iliman Ndiaye",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 60,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
+   "shotType": "LeftFoot",
+   "xg": 0.0314,
+   "x": 89.4,
+   "y": 18.1138853523,
+   "player": "Noni Madueke",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 63,
+   "add": null,
+   "type": "Post",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.3027,
+   "x": 97.6666666661,
+   "y": 34.533750000000005,
+   "player": "Viktor Gyökeres",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 63,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.2267,
+   "x": 100.732758621,
+   "y": 27.194285714000003,
+   "player": "Jurriën Timber",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 66,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.1011,
+   "x": 96.79824561320001,
+   "y": 23.5788535077,
+   "player": "Kai Havertz",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 69,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.4415,
+   "x": 95.9298245603,
+   "y": 34.38125,
+   "player": "Viktor Gyökeres",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 74,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "SetPiece",
+   "shotType": "RightFoot",
+   "xg": 0.0157,
+   "x": 83.8364077672,
+   "y": 20.2858598756,
+   "player": "Ayyoub Bouaddi",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 78,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "IndividualPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0192,
+   "x": 80.0072815544,
+   "y": 36.51625,
+   "player": "Bruno Guimarães",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 83,
+   "add": null,
+   "type": "Goal",
+   "situation": "FromCorner",
+   "shotType": "OtherBodyParts",
+   "xg": 0.1133,
+   "x": 104.525862069,
+   "y": 30.267999999999997,
+   "player": "Jurriën Timber",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ARS",
+   "min": 88,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0202,
+   "x": 91.1,
+   "y": 47.50394904150001,
+   "player": "Piero Hincapié",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 90,
+   "add": 1,
+   "type": "Miss",
+   "situation": "FreeKick",
+   "shotType": "RightFoot",
+   "xg": 0.0358,
+   "x": 80.68300970960001,
+   "y": 48.695031844599995,
+   "player": "Elliot Anderson",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 90,
+   "add": 5,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0894,
+   "x": 95.640350876,
+   "y": 23.859108284899996,
+   "player": "Erling Haaland",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "MCI",
+   "min": 90,
+   "add": 6,
+   "type": "AttemptSaved",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.1285,
+   "x": 99.784482759,
+   "y": 37.66,
+   "player": "Joško Gvardiol",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  }
+ ],
+ "momentum": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   -5
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   3,
+   30
+  ],
+  [
+   4,
+   24
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   6,
+   -35
+  ],
+  [
+   7,
+   -16
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   9,
+   52
+  ],
+  [
+   10,
+   38
+  ],
+  [
+   11,
+   38
+  ],
+  [
+   12,
+   -19
+  ],
+  [
+   13,
+   -19
+  ],
+  [
+   14,
+   -14
+  ],
+  [
+   15,
+   100
+  ],
+  [
+   16,
+   100
+  ],
+  [
+   17,
+   100
+  ],
+  [
+   18,
+   33
+  ],
+  [
+   19,
+   11
+  ],
+  [
+   20,
+   5
+  ],
+  [
+   21,
+   -5
+  ],
+  [
+   22,
+   -3
+  ],
+  [
+   23,
+   8
+  ],
+  [
+   24,
+   24
+  ],
+  [
+   25,
+   0
+  ],
+  [
+   26,
+   -3
+  ],
+  [
+   27,
+   -43
+  ],
+  [
+   28,
+   -65
+  ],
+  [
+   29,
+   -62
+  ],
+  [
+   30,
+   -38
+  ],
+  [
+   31,
+   -16
+  ],
+  [
+   32,
+   -41
+  ],
+  [
+   33,
+   -30
+  ],
+  [
+   34,
+   -100
+  ],
+  [
+   35,
+   -90
+  ],
+  [
+   36,
+   -95
+  ],
+  [
+   37,
+   19
+  ],
+  [
+   38,
+   5
+  ],
+  [
+   39,
+   38
+  ],
+  [
+   40,
+   95
+  ],
+  [
+   41,
+   98
+  ],
+  [
+   42,
+   54
+  ],
+  [
+   43,
+   -38
+  ],
+  [
+   44,
+   -38
+  ],
+  [
+   45,
+   -30
+  ],
+  [
+   45.5,
+   -14
+  ],
+  [
+   46,
+   5
+  ],
+  [
+   47,
+   0
+  ],
+  [
+   48,
+   -100
+  ],
+  [
+   49,
+   -100
+  ],
+  [
+   50,
+   -100
+  ],
+  [
+   51,
+   -24
+  ],
+  [
+   52,
+   -41
+  ],
+  [
+   53,
+   -52
+  ],
+  [
+   54,
+   -22
+  ],
+  [
+   55,
+   -5
+  ],
+  [
+   56,
+   22
+  ],
+  [
+   57,
+   11
+  ],
+  [
+   58,
+   33
+  ],
+  [
+   59,
+   16
+  ],
+  [
+   60,
+   27
+  ],
+  [
+   61,
+   22
+  ],
+  [
+   62,
+   33
+  ],
+  [
+   63,
+   84
+  ],
+  [
+   64,
+   84
+  ],
+  [
+   65,
+   90
+  ],
+  [
+   66,
+   49
+  ],
+  [
+   67,
+   33
+  ],
+  [
+   68,
+   38
+  ],
+  [
+   69,
+   60
+  ],
+  [
+   70,
+   68
+  ],
+  [
+   71,
+   68
+  ],
+  [
+   72,
+   0
+  ],
+  [
+   73,
+   -8
+  ],
+  [
+   74,
+   -19
+  ],
+  [
+   75,
+   -11
+  ],
+  [
+   76,
+   5
+  ],
+  [
+   77,
+   22
+  ],
+  [
+   78,
+   38
+  ],
+  [
+   79,
+   27
+  ],
+  [
+   80,
+   22
+  ],
+  [
+   81,
+   27
+  ],
+  [
+   82,
+   27
+  ],
+  [
+   83,
+   16
+  ],
+  [
+   84,
+   11
+  ],
+  [
+   85,
+   5
+  ],
+  [
+   86,
+   0
+  ],
+  [
+   87,
+   0
+  ],
+  [
+   88,
+   11
+  ],
+  [
+   89,
+   -5
+  ],
+  [
+   90,
+   -11
+  ],
+  [
+   90.5,
+   -26
+  ],
+  [
+   90.75,
+   0
+  ]
+ ],
+ "events": [
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 12,
+   "team": "ARS",
+   "player": "Riccardo Calafiori",
+   "reason": "Foul"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 13,
+   "team": "ARS",
+   "player": "Mikel Merino",
+   "reason": "Foul"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 14,
+   "team": "ARS",
+   "player": "Mikel Arteta",
+   "reason": null
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 23,
+   "team": "MCI",
+   "player": "Enzo Fernández",
+   "reason": "Persistent infringement"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 39,
+   "team": "MCI",
+   "player": "Iliman Ndiaye",
+   "reason": "Dissent"
+  },
+  {
+   "type": "added",
+   "min": 45,
+   "minutes": 3
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 45,
+   "team": "ARS",
+   "player": "Bruno Guimarães",
+   "reason": "Foul"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 89,
+   "team": "MCI",
+   "player": "Gianluigi Donnarumma",
+   "reason": "Dissent"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 90,
+   "team": "ARS",
+   "player": "Jurriën Timber",
+   "reason": "Foul"
+  },
+  {
+   "type": "added",
+   "min": 90,
+   "minutes": 6
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 90,
+   "team": "MCI",
+   "player": "Marc Guéhi",
+   "reason": "Foul"
+  }
+ ],
+ "stats": {
+  "All": {
+   "BallPossesion": [
+    56,
+    44
+   ],
+   "expected_goals": [
+    "1.95",
+    "1.04"
+   ],
+   "total_shots": [
+    13,
+    15
+   ],
+   "ShotsOnTarget": [
+    5,
+    5
+   ],
+   "touches_opp_box": [
+    30,
+    31
+   ],
+   "big_chance": [
+    6,
+    1
+   ],
+   "big_chance_missed_title": [
+    4,
+    0
+   ],
+   "accurate_passes": [
+    "395 (85%)",
+    "310 (83%)"
+   ],
+   "yellow_cards": [
+    4,
+    4
+   ],
+   "corners": [
+    6,
+    3
+   ],
+   "ShotsOffTarget": [
+    5,
+    4
+   ],
+   "blocked_shots": [
+    3,
+    6
+   ],
+   "shots_woodwork": [
+    1,
+    0
+   ],
+   "shots_inside_box": [
+    11,
+    10
+   ],
+   "shots_outside_box": [
+    2,
+    5
+   ],
+   "expected_goals_open_play": [
+    "1.79",
+    "0.81"
+   ],
+   "expected_goals_set_play": [
+    "0.16",
+    "0.24"
+   ],
+   "expected_goals_non_penalty": [
+    "1.95",
+    "1.04"
+   ],
+   "expected_goals_on_target": [
+    "2.43",
+    "1.25"
+   ],
+   "physical_metrics_distance_covered": [
+    120435,
+    114413
+   ],
+   "physical_metrics_running": [
+    27188,
+    22069
+   ],
+   "physical_metrics_sprinting": [
+    2437,
+    2055
+   ],
+   "physical_metrics_number_of_sprints": [
+    118,
+    95
+   ],
+   "passes": [
+    467,
+    373
+   ],
+   "own_half_passes": [
+    165,
+    134
+   ],
+   "opposition_half_passes": [
+    230,
+    176
+   ],
+   "long_balls_accurate": [
+    "13 (42%)",
+    "29 (50%)"
+   ],
+   "accurate_crosses": [
+    "4 (27%)",
+    "5 (42%)"
+   ],
+   "player_throws": [
+    13,
+    8
+   ],
+   "Offsides": [
+    3,
+    0
+   ],
+   "matchstats.headers.tackles": [
+    16,
+    13
+   ],
+   "interceptions": [
+    10,
+    7
+   ],
+   "shot_blocks": [
+    6,
+    3
+   ],
+   "clearances": [
+    15,
+    23
+   ],
+   "keeper_saves": [
+    4,
+    4
+   ],
+   "duel_won": [
+    49,
+    60
+   ],
+   "ground_duels_won": [
+    "36 (46%)",
+    "42 (54%)"
+   ],
+   "aerials_won": [
+    "13 (42%)",
+    "18 (58%)"
+   ],
+   "dribbles_succeeded": [
+    "6 (55%)",
+    "12 (50%)"
+   ],
+   "red_cards": [
+    0,
+    0
+   ],
+   "fouls": [
+    18,
+    14
+   ]
+  },
+  "FirstHalf": {
+   "BallPossesion": [
+    46,
+    54
+   ],
+   "expected_goals": [
+    "0.76",
+    "0.45"
+   ],
+   "total_shots": [
+    5,
+    7
+   ],
+   "ShotsOnTarget": [
+    3,
+    3
+   ],
+   "touches_opp_box": [
+    16,
+    19
+   ],
+   "big_chance": [
+    2,
+    0
+   ],
+   "big_chance_missed_title": [
+    1,
+    0
+   ],
+   "accurate_passes": [
+    "141 (81%)",
+    "170 (85%)"
+   ],
+   "yellow_cards": [
+    3,
+    2
+   ],
+   "corners": [
+    1,
+    2
+   ],
+   "ShotsOffTarget": [
+    2,
+    2
+   ],
+   "blocked_shots": [
+    0,
+    2
+   ],
+   "shots_woodwork": [
+    0,
+    0
+   ],
+   "shots_inside_box": [
+    4,
+    6
+   ],
+   "shots_outside_box": [
+    1,
+    1
+   ],
+   "expected_goals_open_play": [
+    "0.74",
+    "0.39"
+   ],
+   "expected_goals_set_play": [
+    "0.02",
+    "0.06"
+   ],
+   "expected_goals_non_penalty": [
+    "0.76",
+    "0.45"
+   ],
+   "expected_goals_on_target": [
+    "1.38",
+    "0.49"
+   ],
+   "physical_metrics_distance_covered": [
+    60128,
+    56907
+   ],
+   "physical_metrics_running": [
+    14717,
+    11510
+   ],
+   "physical_metrics_sprinting": [
+    1122,
+    1010
+   ],
+   "physical_metrics_number_of_sprints": [
+    55,
+    49
+   ],
+   "passes": [
+    174,
+    199
+   ],
+   "own_half_passes": [
+    71,
+    76
+   ],
+   "opposition_half_passes": [
+    70,
+    94
+   ],
+   "long_balls_accurate": [
+    "9 (56%)",
+    "14 (54%)"
+   ],
+   "accurate_crosses": [
+    "2 (67%)",
+    "4 (57%)"
+   ],
+   "player_throws": [
+    6,
+    4
+   ],
+   "Offsides": [
+    2,
+    0
+   ],
+   "matchstats.headers.tackles": [
+    8,
+    8
+   ],
+   "interceptions": [
+    5,
+    3
+   ],
+   "shot_blocks": [
+    2,
+    0
+   ],
+   "clearances": [
+    7,
+    8
+   ],
+   "keeper_saves": [
+    2,
+    2
+   ],
+   "duel_won": [
+    28,
+    34
+   ],
+   "ground_duels_won": [
+    "19 (45%)",
+    "23 (55%)"
+   ],
+   "aerials_won": [
+    "9 (45%)",
+    "11 (55%)"
+   ],
+   "dribbles_succeeded": [
+    "2 (50%)",
+    "5 (45%)"
+   ],
+   "red_cards": [
+    0,
+    0
+   ],
+   "fouls": [
+    10,
+    9
+   ]
+  },
+  "SecondHalf": {
+   "BallPossesion": [
+    63,
+    37
+   ],
+   "expected_goals": [
+    "1.19",
+    "0.60"
+   ],
+   "total_shots": [
+    8,
+    8
+   ],
+   "ShotsOnTarget": [
+    2,
+    2
+   ],
+   "touches_opp_box": [
+    14,
+    12
+   ],
+   "big_chance": [
+    4,
+    1
+   ],
+   "big_chance_missed_title": [
+    3,
+    0
+   ],
+   "accurate_passes": [
+    "254 (87%)",
+    "140 (80%)"
+   ],
+   "yellow_cards": [
+    1,
+    2
+   ],
+   "corners": [
+    5,
+    1
+   ],
+   "ShotsOffTarget": [
+    3,
+    2
+   ],
+   "blocked_shots": [
+    3,
+    4
+   ],
+   "shots_woodwork": [
+    1,
+    0
+   ],
+   "shots_inside_box": [
+    7,
+    4
+   ],
+   "shots_outside_box": [
+    1,
+    4
+   ],
+   "expected_goals_open_play": [
+    "1.06",
+    "0.42"
+   ],
+   "expected_goals_set_play": [
+    "0.13",
+    "0.18"
+   ],
+   "expected_goals_non_penalty": [
+    "1.19",
+    "0.60"
+   ],
+   "expected_goals_on_target": [
+    "1.05",
+    "0.76"
+   ],
+   "physical_metrics_distance_covered": [
+    60307,
+    57505
+   ],
+   "physical_metrics_running": [
+    12470,
+    10558
+   ],
+   "physical_metrics_sprinting": [
+    1315,
+    1044
+   ],
+   "physical_metrics_number_of_sprints": [
+    63,
+    46
+   ],
+   "passes": [
+    293,
+    174
+   ],
+   "own_half_passes": [
+    94,
+    58
+   ],
+   "opposition_half_passes": [
+    160,
+    82
+   ],
+   "long_balls_accurate": [
+    "4 (27%)",
+    "15 (47%)"
+   ],
+   "accurate_crosses": [
+    "2 (17%)",
+    "1 (20%)"
+   ],
+   "player_throws": [
+    7,
+    4
+   ],
+   "Offsides": [
+    1,
+    0
+   ],
+   "matchstats.headers.tackles": [
+    8,
+    5
+   ],
+   "interceptions": [
+    5,
+    4
+   ],
+   "shot_blocks": [
+    4,
+    3
+   ],
+   "clearances": [
+    8,
+    15
+   ],
+   "keeper_saves": [
+    2,
+    2
+   ],
+   "duel_won": [
+    21,
+    26
+   ],
+   "ground_duels_won": [
+    "17 (47%)",
+    "19 (53%)"
+   ],
+   "aerials_won": [
+    "4 (36%)",
+    "7 (64%)"
+   ],
+   "dribbles_succeeded": [
+    "4 (57%)",
+    "7 (54%)"
+   ],
+   "red_cards": [
+    0,
+    0
+   ],
+   "fouls": [
+    8,
+    5
+   ]
+  }
+ }
+}

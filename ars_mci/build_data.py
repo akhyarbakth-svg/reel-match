@@ -1,0 +1,64 @@
+# match_data.json -> data.js (loaded by index.html) · Arsenal 2-2 Man City, PL MD12, 29 Nov 2026
+import json,os
+H=os.path.dirname(os.path.abspath(__file__))
+D=json.load(open(os.path.join(H,'match_data.json'),encoding='utf-8'))
+HOME=D['home'] # ARS = side A (attacks +x), MCI = side E
+NAMES={(34,'MCI'):'ERLING HAALAND',(40,'ARS'):'KAI HAVERTZ',(48,'MCI'):'ENZO FERNÁNDEZ',(83,'ARS'):'JURRIËN TIMBER'}
+# big chances that didn't go in get their own beat (clock holds, callout): (minute, team, type) -> (beat, name[, keeper])
+CHANCES={(15,'ARS','AttemptSaved'):('save','JURRIËN TIMBER','DONNARUMMA'),(63,'ARS','Post'):('post','VIKTOR GYÖKERES'),(69,'ARS','Miss'):('miss','VIKTOR GYÖKERES')}
+# Timber's 63' miss is the rebound off Gyökeres's post: Opta's team total counts the two as one chance, 1-(1-0.30)(1-0.23) = 0.46,
+# which is why the shots sum to 2.02 but FotMob's Arsenal xG is 1.95. The spike keeps the shot's own xG; the running tally adds only the extra.
+# It also pops just after the post beat (63.15, inside the clock creep) instead of before the minute.
+REBOUND={(63,'ARS','Miss'):((63,'ARS','Post'),63.15)}
+# FotMob logs no VAR entry for the stoppage-time penalty check, so it comes from the Sky Sports report (skysports.com/football/arsenal-vs-manchester-city/report/559554):
+# Gvardiol's goalbound header (FotMob: 90+6, saved/blocked) struck Gyökeres's arm; VAR ruled the contact "not deliberate", arm "tucked in". No penalty.
+MANUAL=[(96.01,"{m:96.01,team:'E',type:'var',name:'GVARDIOL HEADER',min:\"90+6'\",call:'NO PENALTY',what:'GYÖKERES HANDBALL',why:'NOT DELIBERATE'}")]
+VARN={}; REDN={} # none today
+ev,sh=list(MANUAL),[]
+OUT=[]
+def emit(t): OUT.append(t)
+def key(s): return (s['min'],s['team'],s['type'])
+def beat(s): return key(s) in CHANCES
+def clock(s): # 45+N sits inside the first-half stoppage before the HT hold at 45.9; 90+N runs on the clock to END
+    a=s['add'] or 0
+    return 45+0.25*a if s['min']==45 and a else (90+a if s['min']==90 and a else s['min'])
+def label(s):
+    a=s['add']; return f"{s['min']}+{a}'" if a else f"{s['min']}'"
+shots=sorted(D['shots'],key=lambda s:(s['min'],s['add'] or 0))
+for e in D['events']:
+    T='A' if e.get('team')==HOME else 'E'
+    if e['type']=='var':
+        ev.append((e['min']+0.01,f"{{m:{e['min']},team:'{T}',type:'var',name:'{VARN[e['player']]}',min:\"{e['min']}'\",why:'{e['decision'][1].upper()}'}}"))
+    elif e['type']=='card' and e['card'] in('Red','YellowRed'):
+        why='SECOND YELLOW' if e['card']=='YellowRed' else (e['reason'] or '').upper()
+        ev.append((e['min']+0.01,f"{{m:{e['min']},team:'{T}',type:'red',name:'{REDN[e['player']]}',min:\"{e['min']}'\",why:'{why}'}}"))
+for i,s in enumerate(shots):
+    T='A' if s['team']==HOME else 'E'
+    # FotMob x: 0..105 towards the goal attacked, y: 0..68. Arsenal attack +x, City attack -x.
+    sg=1 if T=='A' else -1; x=round(sg*(s['x']-52.5),2); z=round(sg*(s['y']-34),2)
+    if s['type']=='Goal':
+        m=clock(s); lab=label(s)+(' (P)' if s['situation']=='Penalty' else ''); k=(s['min'],s['team'])
+        ev.append((m,f"{{m:{m},team:'{T}',type:'goal',name:'{NAMES[k]}',min:\"{lab}\",xg:{s['xg']:.4f},x:{x},z:{z}}}"))
+    elif beat(s):
+        k,name,*by=CHANCES[key(s)]; m=clock(s); by=f",by:'{by[0]}'" if by else ''
+        ev.append((m,f"{{m:{m},team:'{T}',type:'{k}',name:'{name}',min:\"{label(s)}\",xg:{s['xg']:.4f},x:{x},z:{z}{by}}}"))
+    else:
+        k={'Post':'W','AttemptSaved':'B' if s['blocked'] else 'S','Miss':'M'}[s['type']]
+        if key(s) in REBOUND:
+            pk,m=REBOUND[key(s)]; p=next(o['xg'] for o in shots if key(o)==pk)
+            xc=round(1-(1-p)*(1-s['xg'])-p,4)
+            sh.append(f"[{m},'{T}',{s['xg']:.4f},{x},{z},'{k}',{xc:.4f}]"); continue
+        # same-minute shots pop in sequence just before the minute (and before any beat on it)
+        same=[o for o in shots if o['min']==s['min'] and (o['add'] or 0)==(s['add'] or 0) and o['type']!='Goal' and not beat(o) and key(o) not in REBOUND]
+        m=clock(s)-0.5-0.3*(len(same)-1-same.index(s))
+        sh.append(f"[{round(m,2)},'{T}',{s['xg']:.4f},{x},{z},'{k}']")
+ev=[s for _,s in sorted(ev)]
+# 45.5 = first-half stoppage (+3); 90.5 / 90.75 = second-half stoppage (+6, played to 90+8), stretched to the 98' clock end
+mom=[[{90.5:93,90.75:96}.get(m,m),round(v/100,2)] for m,v in D['momentum']]+[[98,0]]
+emit('const EVENTS=[ // team: A = Arsenal, E = Man City · xG + shot location from FotMob (Opta); the 90+6 VAR check from Sky Sports\n '+',\n '.join(ev)+'];')
+emit('// every other shot: [clock minute, team, xG, x, z, W=woodwork S=saved B=blocked M=off target(, xG added to the running tally when it differs)]')
+emit('const OTHER=['+','.join(sh)+'];')
+emit('// FotMob attacking momentum (xT model) per minute, + = Arsenal on top; 45.5 / 93+ = stoppage time')
+emit('const MOM='+json.dumps(mom,separators=(',',':'))+';')
+NL=chr(10)
+open(os.path.join(H,'data.js'),'w',encoding='utf-8').write('// generated by build_data.py from match_data.json'+NL+NL.join(OUT)+NL); print('wrote data.js')

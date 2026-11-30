@@ -21,3 +21,7 @@ python -I render_par.py frames 5 1245               # 5 parallel workers -> MP4 
 ```
 
 `index.html` is deterministic per frame: `frame(f)` draws frame `f`. You can also open it directly in a browser.
+
+## Other reels
+
+- [`ars_mci/`](ars_mci/README.md) · Arsenal 2-2 Man City, Premier League MD12, 29 Nov 2026. `fetch_data.py` takes an optional output folder as its second argument.
