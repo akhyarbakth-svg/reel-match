@@ -1,0 +1,1245 @@
+{
+ "source": "FotMob match 5868237 (Opta data)",
+ "match": "Barcelona 2-1 Atlético Madrid, LaLiga round 23, Wed, Dec 2, 2026, 20:30 UTC",
+ "venue": "Spotify Camp Nou, Barcelona",
+ "home": "BAR",
+ "away": "ATM",
+ "keepers": {
+  "BAR": "Joan García",
+  "ATM": "Jan Oblak"
+ },
+ "shots": [
+  {
+   "team": "BAR",
+   "min": 9,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0259,
+   "x": 90.5,
+   "y": 20.5661146528,
+   "player": "Pedri",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 9,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0208,
+   "x": 83.6111650488,
+   "y": 13.7088151739,
+   "player": "Lamine Yamal",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 20,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0653,
+   "x": 90.4,
+   "y": 33.77125,
+   "player": "Julián Álvarez",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 22,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0335,
+   "x": 79.66941747679999,
+   "y": 42.1771875,
+   "player": "Giuliano Simeone",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 24,
+   "add": null,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "LeftFoot",
+   "xg": 0.1653,
+   "x": 101.681034483,
+   "y": 41.7146875,
+   "player": "Dani Olmo",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 27,
+   "add": null,
+   "type": "Goal",
+   "situation": "Penalty",
+   "shotType": "LeftFoot",
+   "xg": 0.7884,
+   "x": 94,
+   "y": 34,
+   "player": "Raphinha",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 31,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.184,
+   "x": 91.4,
+   "y": 30.244,
+   "player": "Dani Olmo",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 43,
+   "add": null,
+   "type": "Post",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.1675,
+   "x": 100.3534482762,
+   "y": 30.492499999999996,
+   "player": "Robin Le Normand",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 43,
+   "add": null,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "RightFoot",
+   "xg": 0.0141,
+   "x": 101.9655172416,
+   "y": 46.1727388498,
+   "player": "Álex Baena",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 47,
+   "add": null,
+   "type": "Miss",
+   "situation": "FreeKick",
+   "shotType": "RightFoot",
+   "xg": 0.0367,
+   "x": 78.655825244,
+   "y": 49.3256050933,
+   "player": "Julián Álvarez",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 48,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "SetPiece",
+   "shotType": "Header",
+   "xg": 0.0128,
+   "x": 91.9,
+   "y": 30.645,
+   "player": "Robin Le Normand",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 50,
+   "add": null,
+   "type": "Goal",
+   "situation": "FastBreak",
+   "shotType": "LeftFoot",
+   "xg": 0.1712,
+   "x": 92.1,
+   "y": 26.942142857,
+   "player": "Lamine Yamal",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 54,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0406,
+   "x": 81.471359224,
+   "y": 25.53375,
+   "player": "Lamine Yamal",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 59,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "FromCorner",
+   "shotType": "RightFoot",
+   "xg": 0.0238,
+   "x": 81.24611650560001,
+   "y": 47.854267513,
+   "player": "Julián Álvarez",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 63,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.3847,
+   "x": 95.2543859636,
+   "y": 31.7125,
+   "player": "Raphinha",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 63,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.1953,
+   "x": 95.73684210409999,
+   "y": 39.376904763,
+   "player": "Anthony Gordon",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 65,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0347,
+   "x": 91.4,
+   "y": 45.4020382125,
+   "player": "Dani Olmo",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 71,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0335,
+   "x": 80.0072815544,
+   "y": 26.2853125,
+   "player": "Pedri",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 83,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0638,
+   "x": 83.6111650488,
+   "y": 40.553571429,
+   "player": "Arnau Ortiz",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 85,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0798,
+   "x": 83.160679612,
+   "y": 32.70374999999999,
+   "player": "Johnny Cardoso",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ATM",
+   "min": 88,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0762,
+   "x": 96.0263157884,
+   "y": 46.452993627000005,
+   "player": "Jonathan David",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 90,
+   "add": 5,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0799,
+   "x": 86.6749999996,
+   "y": 34.533750000000005,
+   "player": "Karim Adeyemi",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 90,
+   "add": 6,
+   "type": "AttemptSaved",
+   "situation": "FastBreak",
+   "shotType": "LeftFoot",
+   "xg": 0.4323,
+   "x": 96.79824561320001,
+   "y": 41.5990625,
+   "player": "Karim Adeyemi",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  }
+ ],
+ "momentum": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   2,
+   16
+  ],
+  [
+   3,
+   33
+  ],
+  [
+   4,
+   27
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   6,
+   -5
+  ],
+  [
+   7,
+   16
+  ],
+  [
+   8,
+   54
+  ],
+  [
+   9,
+   84
+  ],
+  [
+   10,
+   68
+  ],
+  [
+   11,
+   35
+  ],
+  [
+   12,
+   -11
+  ],
+  [
+   13,
+   -5
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   15,
+   11
+  ],
+  [
+   16,
+   -22
+  ],
+  [
+   17,
+   -49
+  ],
+  [
+   18,
+   -54
+  ],
+  [
+   19,
+   -54
+  ],
+  [
+   20,
+   -62
+  ],
+  [
+   21,
+   8
+  ],
+  [
+   22,
+   16
+  ],
+  [
+   23,
+   100
+  ],
+  [
+   24,
+   62
+  ],
+  [
+   25,
+   100
+  ],
+  [
+   26,
+   65
+  ],
+  [
+   27,
+   54
+  ],
+  [
+   28,
+   22
+  ],
+  [
+   29,
+   5
+  ],
+  [
+   30,
+   22
+  ],
+  [
+   31,
+   49
+  ],
+  [
+   32,
+   54
+  ],
+  [
+   33,
+   49
+  ],
+  [
+   34,
+   30
+  ],
+  [
+   35,
+   14
+  ],
+  [
+   36,
+   14
+  ],
+  [
+   37,
+   -16
+  ],
+  [
+   38,
+   -41
+  ],
+  [
+   39,
+   -73
+  ],
+  [
+   40,
+   -68
+  ],
+  [
+   41,
+   -38
+  ],
+  [
+   42,
+   -27
+  ],
+  [
+   43,
+   -71
+  ],
+  [
+   44,
+   -16
+  ],
+  [
+   45,
+   -5
+  ],
+  [
+   45.5,
+   49
+  ],
+  [
+   46,
+   0
+  ],
+  [
+   47,
+   -3
+  ],
+  [
+   48,
+   -27
+  ],
+  [
+   49,
+   -30
+  ],
+  [
+   50,
+   27
+  ],
+  [
+   51,
+   52
+  ],
+  [
+   52,
+   54
+  ],
+  [
+   53,
+   11
+  ],
+  [
+   54,
+   38
+  ],
+  [
+   55,
+   43
+  ],
+  [
+   56,
+   33
+  ],
+  [
+   57,
+   22
+  ],
+  [
+   58,
+   38
+  ],
+  [
+   59,
+   30
+  ],
+  [
+   60,
+   14
+  ],
+  [
+   61,
+   -8
+  ],
+  [
+   62,
+   0
+  ],
+  [
+   63,
+   98
+  ],
+  [
+   64,
+   98
+  ],
+  [
+   65,
+   100
+  ],
+  [
+   66,
+   27
+  ],
+  [
+   67,
+   24
+  ],
+  [
+   68,
+   19
+  ],
+  [
+   69,
+   -11
+  ],
+  [
+   70,
+   -3
+  ],
+  [
+   71,
+   -8
+  ],
+  [
+   72,
+   27
+  ],
+  [
+   73,
+   22
+  ],
+  [
+   74,
+   16
+  ],
+  [
+   75,
+   22
+  ],
+  [
+   76,
+   49
+  ],
+  [
+   77,
+   60
+  ],
+  [
+   78,
+   65
+  ],
+  [
+   79,
+   54
+  ],
+  [
+   80,
+   54
+  ],
+  [
+   81,
+   27
+  ],
+  [
+   82,
+   33
+  ],
+  [
+   83,
+   5
+  ],
+  [
+   84,
+   -38
+  ],
+  [
+   85,
+   -100
+  ],
+  [
+   86,
+   -98
+  ],
+  [
+   87,
+   -71
+  ],
+  [
+   88,
+   -27
+  ],
+  [
+   89,
+   -27
+  ],
+  [
+   90,
+   -11
+  ],
+  [
+   90.5,
+   -1
+  ],
+  [
+   90.75,
+   0
+  ]
+ ],
+ "events": [
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 32,
+   "add": null,
+   "team": "BAR",
+   "player": "Lamine Yamal",
+   "reason": "Foul"
+  },
+  {
+   "type": "added",
+   "min": 45,
+   "minutes": 1
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 48,
+   "add": null,
+   "team": "BAR",
+   "player": "Gerard Martín",
+   "reason": "Foul"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 90,
+   "add": null,
+   "team": "ATM",
+   "player": "Arnau Ortiz",
+   "reason": null
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 90,
+   "add": null,
+   "team": "BAR",
+   "player": "Pau Cubarsí",
+   "reason": null
+  },
+  {
+   "type": "added",
+   "min": 90,
+   "minutes": 6
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 90,
+   "add": 2,
+   "team": "BAR",
+   "player": "Hans-Dieter Flick",
+   "reason": "Dissent"
+  }
+ ],
+ "stats": {
+  "All": {
+   "BallPossesion": [
+    57,
+    43
+   ],
+   "expected_goals": [
+    "2.56",
+    "0.57"
+   ],
+   "total_shots": [
+    13,
+    10
+   ],
+   "ShotsOnTarget": [
+    7,
+    5
+   ],
+   "touches_opp_box": [
+    23,
+    21
+   ],
+   "big_chance": [
+    6,
+    1
+   ],
+   "big_chance_missed_title": [
+    5,
+    1
+   ],
+   "accurate_passes": [
+    "550 (89%)",
+    "381 (83%)"
+   ],
+   "yellow_cards": [
+    3,
+    1
+   ],
+   "corners": [
+    5,
+    7
+   ],
+   "ShotsOffTarget": [
+    5,
+    4
+   ],
+   "blocked_shots": [
+    1,
+    1
+   ],
+   "shots_woodwork": [
+    0,
+    2
+   ],
+   "shots_inside_box": [
+    9,
+    5
+   ],
+   "shots_outside_box": [
+    4,
+    5
+   ],
+   "expected_goals_open_play": [
+    "1.60",
+    "0.32"
+   ],
+   "expected_goals_set_play": [
+    "0.17",
+    "0.25"
+   ],
+   "expected_goals_non_penalty": [
+    "1.77",
+    "0.57"
+   ],
+   "expected_goals_on_target": [
+    "2.32",
+    "0.87"
+   ],
+   "passes": [
+    620,
+    458
+   ],
+   "own_half_passes": [
+    225,
+    246
+   ],
+   "opposition_half_passes": [
+    325,
+    135
+   ],
+   "long_balls_accurate": [
+    "19 (56%)",
+    "28 (48%)"
+   ],
+   "accurate_crosses": [
+    "1 (17%)",
+    "3 (23%)"
+   ],
+   "player_throws": [
+    18,
+    16
+   ],
+   "Offsides": [
+    1,
+    3
+   ],
+   "matchstats.headers.tackles": [
+    16,
+    28
+   ],
+   "interceptions": [
+    6,
+    15
+   ],
+   "shot_blocks": [
+    1,
+    1
+   ],
+   "clearances": [
+    31,
+    14
+   ],
+   "keeper_saves": [
+    4,
+    5
+   ],
+   "duel_won": [
+    50,
+    50
+   ],
+   "ground_duels_won": [
+    "41 (48%)",
+    "45 (52%)"
+   ],
+   "aerials_won": [
+    "9 (64%)",
+    "5 (36%)"
+   ],
+   "dribbles_succeeded": [
+    "15 (44%)",
+    "6 (50%)"
+   ],
+   "red_cards": [
+    0,
+    0
+   ],
+   "fouls": [
+    10,
+    11
+   ]
+  },
+  "FirstHalf": {
+   "BallPossesion": [
+    56,
+    44
+   ],
+   "expected_goals": [
+    "1.18",
+    "0.28"
+   ],
+   "total_shots": [
+    5,
+    4
+   ],
+   "ShotsOnTarget": [
+    2,
+    1
+   ],
+   "touches_opp_box": [
+    13,
+    9
+   ],
+   "big_chance": [
+    3,
+    1
+   ],
+   "big_chance_missed_title": [
+    2,
+    1
+   ],
+   "accurate_passes": [
+    "272 (89%)",
+    "209 (86%)"
+   ],
+   "yellow_cards": [
+    1,
+    0
+   ],
+   "corners": [
+    4,
+    5
+   ],
+   "ShotsOffTarget": [
+    3,
+    3
+   ],
+   "blocked_shots": [
+    0,
+    0
+   ],
+   "shots_woodwork": [
+    0,
+    1
+   ],
+   "shots_inside_box": [
+    4,
+    3
+   ],
+   "shots_outside_box": [
+    1,
+    1
+   ],
+   "expected_goals_open_play": [
+    "0.23",
+    "0.10"
+   ],
+   "expected_goals_set_play": [
+    "0.17",
+    "0.18"
+   ],
+   "expected_goals_non_penalty": [
+    "0.40",
+    "0.28"
+   ],
+   "expected_goals_on_target": [
+    "0.84",
+    "0.01"
+   ],
+   "passes": [
+    306,
+    244
+   ],
+   "own_half_passes": [
+    105,
+    130
+   ],
+   "opposition_half_passes": [
+    167,
+    79
+   ],
+   "long_balls_accurate": [
+    "5 (50%)",
+    "16 (55%)"
+   ],
+   "accurate_crosses": [
+    "1 (17%)",
+    "2 (29%)"
+   ],
+   "player_throws": [
+    10,
+    5
+   ],
+   "Offsides": [
+    0,
+    0
+   ],
+   "matchstats.headers.tackles": [
+    9,
+    16
+   ],
+   "interceptions": [
+    2,
+    10
+   ],
+   "shot_blocks": [
+    0,
+    0
+   ],
+   "clearances": [
+    14,
+    9
+   ],
+   "keeper_saves": [
+    1,
+    1
+   ],
+   "duel_won": [
+    24,
+    25
+   ],
+   "ground_duels_won": [
+    "21 (49%)",
+    "22 (51%)"
+   ],
+   "aerials_won": [
+    "3 (50%)",
+    "3 (50%)"
+   ],
+   "dribbles_succeeded": [
+    "5 (26%)",
+    "3 (43%)"
+   ],
+   "red_cards": [
+    0,
+    0
+   ],
+   "fouls": [
+    2,
+    7
+   ]
+  },
+  "SecondHalf": {
+   "BallPossesion": [
+    58,
+    42
+   ],
+   "expected_goals": [
+    "1.37",
+    "0.29"
+   ],
+   "total_shots": [
+    8,
+    6
+   ],
+   "ShotsOnTarget": [
+    5,
+    4
+   ],
+   "touches_opp_box": [
+    10,
+    12
+   ],
+   "big_chance": [
+    3,
+    0
+   ],
+   "big_chance_missed_title": [
+    3,
+    0
+   ],
+   "accurate_passes": [
+    "278 (89%)",
+    "172 (80%)"
+   ],
+   "yellow_cards": [
+    2,
+    1
+   ],
+   "corners": [
+    1,
+    2
+   ],
+   "ShotsOffTarget": [
+    2,
+    1
+   ],
+   "blocked_shots": [
+    1,
+    1
+   ],
+   "shots_woodwork": [
+    0,
+    1
+   ],
+   "shots_inside_box": [
+    5,
+    2
+   ],
+   "shots_outside_box": [
+    3,
+    4
+   ],
+   "expected_goals_open_play": [
+    "1.37",
+    "0.22"
+   ],
+   "expected_goals_set_play": [
+    "0.00",
+    "0.07"
+   ],
+   "expected_goals_non_penalty": [
+    "1.37",
+    "0.29"
+   ],
+   "expected_goals_on_target": [
+    "1.48",
+    "0.86"
+   ],
+   "passes": [
+    314,
+    214
+   ],
+   "own_half_passes": [
+    120,
+    116
+   ],
+   "opposition_half_passes": [
+    158,
+    56
+   ],
+   "long_balls_accurate": [
+    "14 (58%)",
+    "12 (41%)"
+   ],
+   "accurate_crosses": [
+    0,
+    "1 (17%)"
+   ],
+   "player_throws": [
+    8,
+    11
+   ],
+   "Offsides": [
+    1,
+    3
+   ],
+   "matchstats.headers.tackles": [
+    7,
+    12
+   ],
+   "interceptions": [
+    4,
+    5
+   ],
+   "shot_blocks": [
+    1,
+    1
+   ],
+   "clearances": [
+    17,
+    5
+   ],
+   "keeper_saves": [
+    3,
+    4
+   ],
+   "duel_won": [
+    26,
+    25
+   ],
+   "ground_duels_won": [
+    "20 (47%)",
+    "23 (53%)"
+   ],
+   "aerials_won": [
+    "6 (75%)",
+    "2 (25%)"
+   ],
+   "dribbles_succeeded": [
+    "10 (67%)",
+    "3 (60%)"
+   ],
+   "red_cards": [
+    0,
+    0
+   ],
+   "fouls": [
+    8,
+    4
+   ]
+  }
+ }
+}
