@@ -2,37 +2,42 @@
 import json,os
 H=os.path.dirname(os.path.abspath(__file__))
 D=json.load(open(os.path.join(H,'match_data.json'),encoding='utf-8'))
-NAMES={(50,'CHE'):'MORGAN ROGERS',(64,'CHE'):'COLE PALMER'}
-# big chances that didn't go in get their own beat (clock holds, callout): (minute, team, type) -> (beat, name[, keeper])
-CHANCES={(19,'MUN','Miss'):('miss','BRUNO FERNANDES'),(43,'MUN','Miss'):('miss','AMAD DIALLO'),(90,'CHE','Miss'):('miss','VALENTÍN BARCO')}
-VARN={'Matheus Cunha':'MATHEUS CUNHA','Estêvão':'ESTÊVÃO'}
-REDN={'Lisandro Martínez':'LISANDRO MARTÍNEZ'}
+HOME=D['home'] # team A = home (attacks +x, nearest the camera), team E = away
+END=95 # clock end: 90+4 is the last event, so the clock runs on to 90+5
+NAMES={(42,'BAR'):'GAVI',(57,'BAR'):'ANTHONY GORDON',(68,'BAR'):'RAPHINHA',(81,'BAR'):'RAPHINHA',(89,'CEL'):'WILLIOT SWEDBERG'}
+WORD={(81,'BAR'):'BRACE'} # second goal for the same player: callout word + both minutes on the chip
+# big chances that didn't go in get their own beat (clock holds, callout): (minute, team, type, added) -> (beat, name[, keeper])
+CHANCES={(28,'BAR','Miss',None):('miss','ANTHONY GORDON'),(37,'CEL','Miss',None):('miss','ILAIX MORIBA'),(90,'BAR','Miss',4):('miss','KARIM ADEYEMI')}
+VARN={} # VAR calls that ruled out a goal (today's only VAR call, 4', cancelled a Marcos Alonso yellow: not shown)
+REDN={}
 ev,sh=[],[]
 OUT=[]
 def emit(t): OUT.append(t)
-def beat(s): return (s['min'],s['team'],s['type']) in CHANCES and (s['min']!=90 or s['add']==9) # only Barco's 90+9 of the stoppage-time misses
-def clock(s): # 45+N sits inside the first-half stoppage before the HT hold at 45.9; 90+N runs on the clock to 100
+def key(s): return (s['min'],s['team'],s['type'],s['add'])
+def beat(s): return key(s) in CHANCES
+def clock(s): # 45+N sits inside the first-half stoppage before the HT hold at 45.9; 90+N runs on the clock to END
     a=s['add'] or 0
     return 45+0.25*a if s['min']==45 and a else (90+a if s['min']==90 and a else s['min'])
 def label(s):
     a=s['add']; return f"{s['min']}+{a}'" if a else f"{s['min']}'"
 shots=sorted(D['shots'],key=lambda s:(s['min'],s['add'] or 0))
 for e in D['events']:
-    T='A' if e.get('team')=='CHE' else 'E'
-    if e['type']=='var': # both ruled out for offside (FotMob decision: ['Goal ruled out', 'offside'])
+    T='A' if e.get('team')==HOME else 'E'
+    if e['type']=='var' and e['decision'][0]=='Goal ruled out':
         ev.append((e['min']+0.01,f"{{m:{e['min']},team:'{T}',type:'var',name:'{VARN[e['player']]}',min:\"{e['min']}'\",why:'{e['decision'][1].upper()}'}}"))
     elif e['type']=='card' and e['card'] in('Red','YellowRed'):
         why='SECOND YELLOW' if e['card']=='YellowRed' else (e['reason'] or '').upper()
         ev.append((e['min']+0.01,f"{{m:{e['min']},team:'{T}',type:'red',name:'{REDN[e['player']]}',min:\"{e['min']}'\",why:'{why}'}}"))
 for i,s in enumerate(shots):
-    T='A' if s['team']=='CHE' else 'E'
-    # FotMob x: 0..105 towards the goal attacked, y: 0..68. Chelsea attack +x, United attack -x.
+    T='A' if s['team']==HOME else 'E'
+    # FotMob x: 0..105 towards the goal attacked, y: 0..68. The home side attacks +x, the away side -x.
     sg=1 if T=='A' else -1; x=round(sg*(s['x']-52.5),2); z=round(sg*(s['y']-34),2)
     if s['type']=='Goal':
         m=clock(s); lab=label(s)+(' (P)' if s['situation']=='Penalty' else ''); k=(s['min'],s['team'])
-        ev.append((m,f"{{m:{m},team:'{T}',type:'goal',name:'{NAMES[k]}',min:\"{lab}\",xg:{s['xg']:.4f},x:{x},z:{z}}}"))
+        w=f",word:'{WORD[k]}'" if k in WORD else ''
+        ev.append((m,f"{{m:{m},team:'{T}',type:'goal',name:'{NAMES[k]}',min:\"{lab}\",xg:{s['xg']:.4f},x:{x},z:{z}{w}}}"))
     elif beat(s):
-        k,name,*by=CHANCES[(s['min'],s['team'],s['type'])]; m=clock(s); by=f",by:'{by[0]}'" if by else ''
+        k,name,*by=CHANCES[key(s)]; m=clock(s); by=f",by:'{by[0]}'" if by else ''
         ev.append((m,f"{{m:{m},team:'{T}',type:'{k}',name:'{name}',min:\"{label(s)}\",xg:{s['xg']:.4f},x:{x},z:{z}{by}}}"))
     else:
         # same-minute shots pop in sequence just before the minute (and before any beat on it)
@@ -41,12 +46,13 @@ for i,s in enumerate(shots):
         k={'Post':'W','AttemptSaved':'B' if s['blocked'] else 'S','Miss':'M'}[s['type']]
         sh.append(f"[{round(m,2)},'{T}',{s['xg']:.4f},{x},{z},'{k}']")
 ev=[s for _,s in sorted(ev)]
-# 45.5 = first-half stoppage; 90.5 / 90.75 = second-half stoppage (+10), stretched to the 100' clock end
-mom=[[{90.5:94,90.75:98}.get(m,m),round(v/100,2)] for m,v in D['momentum']]+[[100,0]]
-emit('const EVENTS=[ // team: A = Chelsea, E = Man United · xG + shot location from FotMob (Opta)\n '+',\n '.join(ev)+'];')
+# 45.5 = first-half stoppage; 90.5 / 90.75 = second-half stoppage, stretched to the END clock
+mom=[[{90.5:92,90.75:94}.get(m,m),round(v/100,2)] for m,v in D['momentum']]+[[END,0]]
+emit(f'const END={END}; // clock end (90+{END-90})')
+emit(f"const EVENTS=[ // team: A = {HOME} (home), E = {D['away']} (away) · xG + shot location from FotMob (Opta)\n "+',\n '.join(ev)+'];')
 emit('// every other shot: [clock minute, team, xG, x, z, W=woodwork S=saved B=blocked M=off target]')
 emit('const OTHER=['+','.join(sh)+'];')
-emit('// FotMob attacking momentum (xT model) per minute, + = Chelsea on top; 45.5 / 94+ = stoppage time')
+emit('// FotMob attacking momentum (xT model) per minute, + = home side on top; 45.5 / 92+ = stoppage time')
 emit('const MOM='+json.dumps(mom,separators=(',',':'))+';')
 NL=chr(10)
 open(os.path.join(H,'data.js'),'w',encoding='utf-8').write('// generated by build_data.py from match_data.json'+NL+NL.join(OUT)+NL); print('wrote data.js')

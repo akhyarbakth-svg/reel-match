@@ -1,7 +1,7 @@
 # parallel render: N Chromium workers each take an interleaved-free contiguous chunk, write JPEGs, then one ffmpeg encode at 30 fps
-import sys,os,time,subprocess,multiprocessing as mp,imageio_ffmpeg
-URL='file:///E:/Page%20Content/reel_che_mun/index.html'
-OUT='E:/Page Content/Videos/Game State-V15/Chelsea_vs_Man_United_PL_Reel.mp4'
+import pathlib,sys,os,time,subprocess,multiprocessing as mp,imageio_ffmpeg
+URL=pathlib.Path(__file__).resolve().with_name('index.html').as_uri()
+OUT=sys.argv[4] if len(sys.argv)>4 else 'Barcelona_vs_Celta_Vigo_LaLiga_Reel.mp4' # optional 4th arg: output path
 def work(args):
     wid,lo,hi,fdir=args
     from playwright.sync_api import sync_playwright
