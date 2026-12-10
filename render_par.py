@@ -3,12 +3,12 @@ import sys,os,time,subprocess,multiprocessing as mp,imageio_ffmpeg
 URL='file:///E:/Page%20Content/reel_che_mun/index.html'
 OUT='E:/Page Content/Videos/Game State-V15/Chelsea_vs_Man_United_PL_Reel.mp4'
 def work(args):
-    wid,lo,hi,fdir=args
+    wid,lo,hi,fdir,url=args
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b=p.chromium.launch(args=["--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader","--ignore-gpu-blocklist"])
         pg=b.new_page(viewport={'width':1080,'height':1920}); pg.on('pageerror',lambda e:print('ERR',wid,e,flush=True))
-        pg.goto(URL); pg.wait_for_function('window.READY===true',timeout=30000); pg.wait_for_timeout(800)
+        pg.goto(url); pg.wait_for_function('window.READY===true',timeout=30000); pg.wait_for_timeout(800)
         t0=time.time()
         for f in range(lo,hi):
             pg.evaluate(f"frame({f})"); pg.screenshot(path=f'{fdir}/f_{f:05d}.jpg',type='jpeg',quality=95)
@@ -16,8 +16,11 @@ def work(args):
         b.close()
     return wid
 if __name__=='__main__':
+    # usage: render_par.py <frame dir> <workers> <total frames> [page url, e.g. file:///E:/.../ars_rma/index.html] [out .mp4]
     fdir=sys.argv[1]; N=int(sys.argv[2]); total=int(sys.argv[3]); os.makedirs(fdir,exist_ok=True)
-    step=(total+N-1)//N; jobs=[(i,i*step,min(total,(i+1)*step),fdir) for i in range(N)]
+    if len(sys.argv)>4: URL=sys.argv[4]
+    if len(sys.argv)>5: OUT=sys.argv[5]
+    step=(total+N-1)//N; jobs=[(i,i*step,min(total,(i+1)*step),fdir,URL) for i in range(N)]
     t0=time.time()
     with mp.Pool(N) as pool:
         for w in pool.imap_unordered(work,jobs): print('worker done',w,round(time.time()-t0),'s',flush=True)
