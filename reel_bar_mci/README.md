@@ -1,6 +1,6 @@
 # Barcelona 2-1 Man City · match replay reel
 
-Game State 1080×1920 reel for Barcelona v Manchester City (Champions League league phase MD6, 8 Dec 2026, Spotify Camp Nou). It uses the same 3D xG surface as the Chelsea v United reel in the repo root: spike height is shot xG, colour is territory (Barça garnet/blue stripes, City sky blue). There's no audio.
+Game State 1080×1920 reel for Barcelona v Manchester City (Champions League league phase MD6, 8 Dec 2026, Spotify Camp Nou). It uses the same 3D xG surface as the Chelsea v United reel in the repo root: spike height is shot xG, colour is territory (Barça garnet/blue stripes, City sky blue). There's no audio. Fonts are bundled in `fonts/` (Outfit for scores, clock, callouts and stats; Poppins for labels and copy; both SIL OFL), so the reel looks the same on any machine.
 
 Beats: Joan García saves from Haaland (22'), Fermín López header 1-0 (34'), Haaland header 1-1 (73'), Raphinha 2-1 (78'), Joan García saves from Khusanov (90+2'). The clock runs to 90+3.
 

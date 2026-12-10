@@ -2,12 +2,19 @@
 <html><head><meta charset="utf-8"><title>Barcelona v Man City reel</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+/* fonts bundled in fonts/ (SIL OFL): Outfit for the big numbers and callouts, Poppins for labels and copy */
+@font-face{font-family:'Outfit';src:url(fonts/Outfit.ttf) format('truetype');font-weight:100 900}
+@font-face{font-family:'Poppins';src:url(fonts/Poppins-Regular.ttf) format('truetype');font-weight:400}
+@font-face{font-family:'Poppins';src:url(fonts/Poppins-Medium.ttf) format('truetype');font-weight:500}
+@font-face{font-family:'Poppins';src:url(fonts/Poppins-SemiBold.ttf) format('truetype');font-weight:600}
+@font-face{font-family:'Poppins';src:url(fonts/Poppins-Bold.ttf) format('truetype');font-weight:700}
+@font-face{font-family:'Poppins';src:url(fonts/Poppins-ExtraBold.ttf) format('truetype');font-weight:800}
 /* team themes sampled from the crests and kits: Barcelona = garnet #A50044 (brightened to lead, blaugrana blue #004D98 halo, crest gold on the trim) · Man City = sky blue #6CADDF (sky leads, white halo, navy #00285E underneath) */
 :root{--A:#ff2d6a;--A2:#3d74ff;--Al:#ff8fb0;--Eb:#6cc4ff;--Eg:#f2f8ff;--Ebl:#d6efff;--Egl:#6cc4ff;--Y:#c6ff3d;--ice:#dbe7ff;--dim:#7886a6;--hair:rgba(190,212,255,.22)}
-html,body{width:1080px;height:1920px;background:#03050b;overflow:hidden;color:#eaf2ff;font-family:'Bahnschrift','Segoe UI',sans-serif}
+html,body{width:1080px;height:1920px;background:#03050b;overflow:hidden;color:#eaf2ff;font-family:'Poppins',sans-serif;font-variant-numeric:tabular-nums}
 #stage{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 860px}
 .abs{position:absolute}
-.mono{font-family:'Consolas',monospace}
+.mono{font-family:'Poppins',sans-serif}
 #bg{position:absolute;inset:-80px;background:radial-gradient(ellipse 72% 40% at 50% 42%,#10203f 0%,rgba(9,16,34,.55) 48%,rgba(3,5,11,0) 78%),linear-gradient(#03050b,#050b18 46%,#03050b)}
 #tint{position:absolute;inset:-80px;opacity:0;mix-blend-mode:screen}
 canvas#gl,#bloom{position:absolute;left:0;top:0;width:1080px;height:1920px}
@@ -20,7 +27,7 @@ canvas#gl,#bloom{position:absolute;left:0;top:0;width:1080px;height:1920px}
 .br.bl{left:26px;bottom:26px;border-left-width:2px;border-bottom-width:2px}
 .br.bb{right:26px;bottom:26px;border-right-width:2px;border-bottom-width:2px}
 
-#top{left:64px;right:64px;top:50px;display:flex;justify-content:space-between;align-items:center;font:600 21px Consolas;letter-spacing:3px;color:#a9b7d6}
+#top{left:64px;right:64px;top:50px;display:flex;justify-content:space-between;align-items:center;font:600 19px 'Poppins';letter-spacing:2px;color:#a9b7d6}
 #top b{color:#fff;font-weight:700}
 #top .rp{color:#cfd9ef;display:flex;align-items:center;gap:10px}
 #top .rp i{width:12px;height:12px;border-radius:50%;background:var(--Y);box-shadow:0 0 10px var(--Y)}
@@ -30,34 +37,34 @@ canvas#gl,#bloom{position:absolute;left:0;top:0;width:1080px;height:1920px}
 .team .bar{position:absolute;left:0;top:14px;width:6px;height:108px;border-radius:3px}
 .team .crest{position:absolute;left:18px;top:16px;width:104px;height:104px;object-fit:contain;filter:drop-shadow(0 0 12px rgba(0,0,0,.8))}
 .team .rc{position:absolute;left:98px;top:84px;width:20px;height:27px;border-radius:3px;background:#ff2330;border:2px solid #fff;box-shadow:0 0 14px #ff2330;transform:rotate(10deg);opacity:0}
-.team .code{position:absolute;left:138px;top:14px;font-size:54px;font-weight:700;letter-spacing:2px;line-height:1}
-.team .name{position:absolute;left:140px;top:76px;font:600 16px Consolas;letter-spacing:4px;color:var(--dim)}
-.team .score{position:absolute;left:258px;top:0;width:120px;height:136px;text-align:center;font:700 158px/136px 'Agency FB';transform-origin:50% 60%}
-.team .mini{position:absolute;left:396px;top:16px;font:600 20px Consolas;letter-spacing:2px;color:var(--dim);line-height:36px;white-space:nowrap}
+.team .code{position:absolute;left:138px;top:16px;font:800 52px/1 'Outfit';letter-spacing:1px}
+.team .name{position:absolute;left:140px;top:76px;font:600 14px 'Poppins';letter-spacing:3px;color:var(--dim)}
+.team .score{position:absolute;left:258px;top:0;width:120px;height:136px;text-align:center;font:800 132px/136px 'Outfit';transform-origin:50% 60%}
+.team .mini{position:absolute;left:396px;top:16px;font:600 18px 'Poppins';letter-spacing:2px;color:var(--dim);line-height:36px;white-space:nowrap}
 .team .mini b{color:#eef4ff;font-size:27px;margin-left:12px;font-weight:700}
-.team .mins{font:700 19px Consolas;color:#d4ddf0;letter-spacing:0;height:36px}
+.team .mins{font:700 17px 'Poppins';color:#d4ddf0;letter-spacing:0;height:36px}
 .team .mins span{margin-right:9px}
 .team .burst{position:absolute;left:318px;top:68px;width:10px;height:10px;border-radius:50%;border:3px solid #fff;opacity:0;transform:translate(-50%,-50%)}
 #vs{left:0;right:0;top:1060px;height:300px;opacity:0}
 #vs img{position:absolute;top:0;width:210px;height:210px;object-fit:contain;filter:drop-shadow(0 0 28px rgba(0,0,0,.9))}
 #vs .a{left:170px}#vs .e{right:170px}
-#vs .x{position:absolute;left:0;right:0;top:58px;text-align:center;font:700 86px/1 'Agency FB';letter-spacing:4px;color:#f2f5ff;text-shadow:0 0 22px rgba(0,0,0,.95)}
-#vs .s{position:absolute;left:0;right:0;top:236px;text-align:center;font:700 22px Consolas;letter-spacing:5px;color:#c3cde4;text-shadow:0 0 10px #000,0 0 4px #000}
+#vs .x{position:absolute;left:0;right:0;top:62px;text-align:center;font:800 76px/1 'Outfit';letter-spacing:6px;color:#f2f5ff;text-shadow:0 0 22px rgba(0,0,0,.95)}
+#vs .s{position:absolute;left:0;right:0;top:236px;text-align:center;font:700 20px 'Poppins';letter-spacing:4px;color:#c3cde4;text-shadow:0 0 10px #000,0 0 4px #000}
 
 #clock{right:50px;top:104px;width:214px;height:250px}
 #clock svg{position:absolute;left:0;top:0}
-#clock .m{position:absolute;left:0;top:0;width:214px;height:214px;display:flex;align-items:center;justify-content:center;font:700 86px 'Agency FB';letter-spacing:1px}
-#clock .h{position:absolute;left:0;top:220px;width:214px;text-align:center;font:600 18px Consolas;letter-spacing:4px;color:#a9b7d6}
+#clock .m{position:absolute;left:0;top:0;width:214px;height:214px;display:flex;align-items:center;justify-content:center;font:700 70px 'Outfit';letter-spacing:-1px}
+#clock .h{position:absolute;left:0;top:220px;width:214px;text-align:center;font:600 16px 'Poppins';letter-spacing:3px;color:#a9b7d6}
 
 #call{left:0;right:0;top:1086px;text-align:center;opacity:0}
-#call .t{position:relative;display:inline-block;font:700 214px/1 'Agency FB';letter-spacing:10px}
+#call .t{position:relative;display:inline-block;font:900 176px/1 'Outfit';letter-spacing:10px}
 #call .t:before,#call .t:after{content:attr(data-text);position:absolute;left:0;top:0;width:100%;text-align:center;mix-blend-mode:screen}
 #call .t:before{color:#22e6ff;clip-path:inset(var(--c1,0%) 0 var(--c2,100%) 0);transform:translateX(var(--g1,0px))}
 #call .t:after{color:#ff2a6d;clip-path:inset(var(--c3,0%) 0 var(--c4,100%) 0);transform:translateX(var(--g2,0px))}
-#call .n{display:flex;align-items:center;justify-content:center;gap:16px;font:700 46px 'Bahnschrift';letter-spacing:3px;margin-top:2px;text-shadow:0 0 18px rgba(0,0,0,.9),0 2px 4px #000}
+#call .n{display:flex;align-items:center;justify-content:center;gap:16px;font:700 38px 'Poppins';letter-spacing:1px;margin-top:2px;text-shadow:0 0 18px rgba(0,0,0,.9),0 2px 4px #000}
 #call .n img{width:62px;height:62px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(0,0,0,.9))}
 #call .n .card{display:inline-block;width:34px;height:46px;border-radius:4px;background:#ff2330;border:2.5px solid #fff;box-shadow:0 0 18px #ff2330;transform:rotate(10deg)}
-#call .chip{display:inline-block;margin-top:16px;font:700 23px Consolas;letter-spacing:3px;padding:9px 20px 8px;background:rgba(6,12,26,.72);border:1.5px solid rgba(220,230,255,.35);position:relative}
+#call .chip{display:inline-block;margin-top:16px;font:700 21px 'Poppins';letter-spacing:2px;padding:9px 20px 8px;background:rgba(6,12,26,.72);border:1.5px solid rgba(220,230,255,.35);position:relative}
 #call .chip:before,#call .chip:after{content:'';position:absolute;width:12px;height:12px;border:2px solid var(--Y)}
 #call .chip:before{left:-5px;top:-5px;border-right:0;border-bottom:0}
 #call .chip:after{right:-5px;bottom:-5px;border-left:0;border-top:0}
@@ -67,20 +74,20 @@ canvas#gl,#bloom{position:absolute;left:0;top:0;width:1080px;height:1920px}
 #tag .ln{position:absolute;left:0;top:-1px;width:78px;height:2px;background:linear-gradient(90deg,#fff,rgba(255,255,255,.5));transform-origin:0 50%;transform:rotate(-42deg)}
 #tag .box{position:absolute;left:56px;bottom:50px;padding:8px 14px 7px 64px;background:rgba(5,10,22,.8);border-left:4px solid #fff;white-space:nowrap}
 #tag .box img{position:absolute;left:10px;top:50%;width:44px;height:44px;margin-top:-22px;object-fit:contain}
-#tag .box b{display:block;font:700 34px/1 Consolas;letter-spacing:1px}
-#tag .box span{display:block;font:700 16px Consolas;letter-spacing:3px;color:#b8c5e0;margin-top:5px}
+#tag .box b{display:block;font:700 32px/1 'Poppins';letter-spacing:1px}
+#tag .box span{display:block;font:700 14px 'Poppins';letter-spacing:2px;color:#b8c5e0;margin-top:5px}
 
-.glab{position:absolute;left:0;top:0;font:700 19px Consolas;letter-spacing:1px;color:var(--Y);opacity:0;white-space:nowrap;text-shadow:0 0 8px #000,0 0 3px #000}
+.glab{position:absolute;left:0;top:0;font:700 17px 'Poppins';letter-spacing:1px;color:var(--Y);opacity:0;white-space:nowrap;text-shadow:0 0 8px #000,0 0 3px #000}
 
 #stats{left:64px;right:64px;top:1062px;opacity:0}
 #stats .hd{display:flex;justify-content:space-between;align-items:center;height:58px}
-#stats .hd span{display:flex;align-items:center;gap:12px;font:700 17px Consolas;letter-spacing:4px;color:#a9b7d6}
+#stats .hd span{display:flex;align-items:center;gap:12px;font:700 15px 'Poppins';letter-spacing:3px;color:#a9b7d6}
 #stats .hd img{width:50px;height:50px;object-fit:contain}
 #stats .r{display:flex;align-items:flex-end;height:76px}
-#stats .v{width:150px;font:700 54px/1 'Agency FB';letter-spacing:1px}
+#stats .v{width:150px;font:700 46px/1 'Outfit';letter-spacing:0}
 #stats .v.b{text-align:right}
 #stats .mid{flex:1;padding:0 18px 8px}
-#stats .lab{text-align:center;font:700 18px Consolas;letter-spacing:5px;color:#a9b7d6;margin-bottom:9px}
+#stats .lab{text-align:center;font:700 16px 'Poppins';letter-spacing:4px;color:#a9b7d6;margin-bottom:9px}
 #stats .bar{display:flex;gap:6px;height:10px}
 #stats .bar i{display:block;height:10px;-webkit-mask:repeating-linear-gradient(90deg,#000 0 9px,transparent 9px 12px)}
 #stats .bar i.a{background:repeating-linear-gradient(90deg,var(--A) 0 12px,var(--A2) 12px 24px);box-shadow:0 0 10px rgba(255,45,106,.7)}
@@ -93,16 +100,16 @@ canvas#gl,#bloom{position:absolute;left:0;top:0;width:1080px;height:1920px}
 #ins{left:64px;right:64px;top:1452px;height:66px;display:flex;align-items:center;gap:20px;padding:0 22px;background:linear-gradient(90deg,rgba(20,34,64,.62),rgba(10,18,36,.25));border:1px solid rgba(190,212,255,.16)}
 #ins:before{content:'';position:absolute;left:-1px;top:-1px;width:16px;height:16px;border-left:3px solid var(--Y);border-top:3px solid var(--Y)}
 #ins:after{content:'';position:absolute;right:-1px;bottom:-1px;width:16px;height:16px;border-right:3px solid var(--Y);border-bottom:3px solid var(--Y)}
-#ins .k{font:700 19px Consolas;letter-spacing:3px;color:var(--Y);white-space:nowrap}
-#ins .tx{font:600 25px 'Bahnschrift';letter-spacing:1px;white-space:nowrap;overflow:hidden;color:#f1f5ff}
+#ins .k{font:700 17px 'Poppins';letter-spacing:2px;color:var(--Y);white-space:nowrap}
+#ins .tx{font:600 22px 'Poppins';letter-spacing:.5px;white-space:nowrap;overflow:hidden;color:#f1f5ff}
 #ins .cur{display:inline-block;width:13px;height:26px;background:var(--Y);margin-left:-14px}
 
-#tlh{left:64px;right:64px;top:1546px;display:flex;justify-content:space-between;font:700 18px Consolas;letter-spacing:3px;color:#97a5c4}
+#tlh{left:64px;right:64px;top:1546px;display:flex;justify-content:space-between;font:700 16px 'Poppins';letter-spacing:2px;color:#97a5c4}
 #tl{left:64px;top:1576px;width:952px;height:168px}
-#axis{left:64px;right:64px;top:1750px;font:600 17px Consolas;letter-spacing:3px;color:#66728f;display:flex;justify-content:space-between}
+#axis{left:64px;right:64px;top:1750px;font:600 15px 'Poppins';letter-spacing:2px;color:#66728f;display:flex;justify-content:space-between}
 #brand{left:64px;right:64px;top:1830px;display:flex;justify-content:space-between;align-items:center;font-size:27px;font-weight:700;letter-spacing:.8px}
 #brand .l img{display:block;height:36px;filter:drop-shadow(0 0 10px rgba(242,243,238,.18))}
-#brand .r{display:flex;align-items:center;gap:12px;font:600 18px Consolas;letter-spacing:5px;color:#9ba3ae}
+#brand .r{display:flex;align-items:center;gap:12px;font:600 16px 'Poppins';letter-spacing:4px;color:#9ba3ae}
 #brand .r i{width:10px;height:10px;border-radius:50%;background:var(--Y);box-shadow:0 0 10px var(--Y)}
 </style></head><body>
 <div id="stage">
@@ -453,7 +460,7 @@ function setHUD(f){ const m=mArr[f], t=f/FPS, ft=f>=FT_FRAME, ftU=ft?(f-FT_FRAME
     $(id+' .mins').innerHTML=mins.map(x=>`<span><span style="color:${col};text-shadow:0 0 8px ${col2}">●</span>${x}</span>`).join('');
     const [xg,n]=xgLive(team,t); $(id+' .xg').textContent=xg.toFixed(2); $(id+' .sh').textContent=n; }
   // clock ring
-  const isHT=htArr[f]; $('#clock .m').textContent=ft?'FT':(isHT?'HT':clockStr(m)); $('#clock .m').style.fontSize=(ft||isHT?96:(m>=91?66:86))+'px';
+  const isHT=htArr[f]; $('#clock .m').textContent=ft?'FT':(isHT?'HT':clockStr(m)); $('#clock .m').style.fontSize=(ft||isHT?78:(m>=91?50:70))+'px';
   $('#clock .h').textContent=ft?'FULL TIME':(isHT?'HALF-TIME':(m<46?'1ST HALF':'2ND HALF'));
   const pr=Math.min(1,m/END); $('#prog').setAttribute('stroke-dashoffset',527.79*(1-pr));
   const pa=pr*Math.PI*2-Math.PI/2; $('#phd').setAttribute('cx',107+Math.cos(pa)*84); $('#phd').setAttribute('cy',107+Math.sin(pa)*84); $('#phd').style.opacity=ft?0:1;
@@ -470,7 +477,7 @@ function setHUD(f){ const m=mArr[f], t=f/FPS, ft=f>=FT_FRAME, ftU=ft?(f-FT_FRAME
   if(ev>=0&&!ft){ const E=EVENTS[ev], a=t-trig[ev]-IMPACT, dw=dwellT[ev]; const isG=E.type==='goal', isR=E.type==='red', isC=isChance(E); const col=isG?TC[E.team]:(isR?RED:ICE), col2=isG?TC2[E.team]:(isC?TC[E.team]:col);
     const o=a<0?0:Math.min(1,a/0.06)*clamp((dw+0.75-a)/0.25); call.style.opacity=o;
     const T=call.querySelector('.t'); const word=isG?(E.word||'GOAL'):(isR?'RED CARD':(isC?({post:'WOODWORK',save:'SAVED'}[E.type]||'MISSED'):'NO GOAL')); if(T.textContent!==word){T.textContent=word;T.dataset.text=word;}
-    const big=isG&&!E.word; T.style.fontSize=big?'214px':'178px'; // HAT-TRICK is over twice as long as GOAL: set it like the other long words
+    const big=isG&&!E.word; T.style.fontSize=big?'176px':'146px'; // HAT-TRICK is over twice as long as GOAL: set it like the other long words
     const sp=1+0.55*Math.exp(-Math.max(0,a)*9)*Math.cos(Math.max(0,a)*20); T.style.transform=`skewX(-8deg) scale(${sp})`; T.style.letterSpacing=((big?10:6)+(big?40:22)*Math.exp(-Math.max(0,a)*10))+'px';
     T.style.color=col; T.style.textShadow=`0 0 30px ${col}, 0 0 64px ${col2}cc, 0 4px 0 #000`;
     const gA=a>=0&&a<0.32?1:(a<0.9&&Math.abs(hash(f*3.1))>0.82?0.6:0); const g1=(hash(f*1.7)*26*gA).toFixed(1), g2=(hash(f*2.3)*26*gA).toFixed(1);
