@@ -1,0 +1,1243 @@
+{
+ "source": "FotMob match 1000025101 (Opta data)",
+ "match": "Real Zaragoza 0-3 Barcelona, Copa del Rey 16th Finals, Tue, Dec 15, 2026, 20:00 UTC",
+ "venue": "Ibercaja Estadio, Zaragoza",
+ "home": "ZAR",
+ "away": "BAR",
+ "shots": [
+  {
+   "team": "BAR",
+   "min": 7,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.4248,
+   "x": 103.3879310346,
+   "y": 29.295476189000002,
+   "player": "Gabriel Jesus",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 12,
+   "add": null,
+   "type": "Goal",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.4116,
+   "x": 98.8245614033,
+   "y": 34,
+   "player": "Karim Adeyemi",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 18,
+   "add": null,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "Header",
+   "xg": 0.0206,
+   "x": 95.640350876,
+   "y": 38.872619049,
+   "player": "Rubén Iranzo",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 21,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0393,
+   "x": 92.8,
+   "y": 25.013437500000002,
+   "player": "Dani Olmo",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 28,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0247,
+   "x": 96.7017543851,
+   "y": 47.6440764301,
+   "player": "Raúl Pereira",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 28,
+   "add": null,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "RightFoot",
+   "xg": 0.0264,
+   "x": 83.6111650488,
+   "y": 25.591562500000002,
+   "player": "Hugo Pinilla",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 33,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0735,
+   "x": 84.9573529404,
+   "y": 32.24625,
+   "player": "Peter Ademo",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 38,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.0069,
+   "x": 103.103448276,
+   "y": 21.7571974559,
+   "player": "Eric García",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 40,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0389,
+   "x": 102.4396551726,
+   "y": 21.617070067300002,
+   "player": "Gabriel Jesus",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 42,
+   "add": null,
+   "type": "Goal",
+   "situation": "SetPiece",
+   "shotType": "Header",
+   "xg": 0.2003,
+   "x": 97.8596491223,
+   "y": 36.135000000000005,
+   "player": "Gabriel Jesus",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 51,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0395,
+   "x": 90.6,
+   "y": 25.8228125,
+   "player": "Yussif Saidu",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 57,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0348,
+   "x": 91.7,
+   "y": 42.46625,
+   "player": "Anthony Gordon",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 64,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "SetPiece",
+   "shotType": "Header",
+   "xg": 0.1182,
+   "x": 96.4122807008,
+   "y": 33.8475,
+   "player": "Yussif Saidu",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 67,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0693,
+   "x": 86.99705882319999,
+   "y": 37.78,
+   "player": "Edu Espiau",
+   "onTarget": true,
+   "blocked": true,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 76,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "LeftFoot",
+   "xg": 0.0347,
+   "x": 86.6749999996,
+   "y": 41.31,
+   "player": "Diego González",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 78,
+   "add": null,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0944,
+   "x": 90.6,
+   "y": 31.78875,
+   "player": "Yussif Saidu",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 84,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "Header",
+   "xg": 0.109,
+   "x": 96.2192982446,
+   "y": 34.61,
+   "player": "Yussif Saidu",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 87,
+   "add": null,
+   "type": "AttemptSaved",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0553,
+   "x": 86.13823529359999,
+   "y": 24.8978125,
+   "player": "Anthony Gordon",
+   "onTarget": true,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 90,
+   "add": 1,
+   "type": "Miss",
+   "situation": "FromCorner",
+   "shotType": "LeftFoot",
+   "xg": 0.0204,
+   "x": 79.21893204,
+   "y": 40.30142857199999,
+   "player": "Jaume Jardí",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "BAR",
+   "min": 90,
+   "add": 2,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0202,
+   "x": 85.3867647052,
+   "y": 48.9752866218,
+   "player": "Anthony Gordon",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  },
+  {
+   "team": "ZAR",
+   "min": 90,
+   "add": 3,
+   "type": "Miss",
+   "situation": "RegularPlay",
+   "shotType": "RightFoot",
+   "xg": 0.0154,
+   "x": 78.5432038848,
+   "y": 52.548535031099995,
+   "player": "Iker Vadillo",
+   "onTarget": false,
+   "blocked": false,
+   "ownGoal": false
+  }
+ ],
+ "momentum": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   -19
+  ],
+  [
+   2,
+   -35
+  ],
+  [
+   3,
+   -57
+  ],
+  [
+   4,
+   -43
+  ],
+  [
+   5,
+   -43
+  ],
+  [
+   6,
+   -41
+  ],
+  [
+   7,
+   -100
+  ],
+  [
+   8,
+   -98
+  ],
+  [
+   9,
+   -68
+  ],
+  [
+   10,
+   5
+  ],
+  [
+   11,
+   -5
+  ],
+  [
+   12,
+   -100
+  ],
+  [
+   13,
+   -68
+  ],
+  [
+   14,
+   -52
+  ],
+  [
+   15,
+   5
+  ],
+  [
+   16,
+   -33
+  ],
+  [
+   17,
+   -43
+  ],
+  [
+   18,
+   3
+  ],
+  [
+   19,
+   3
+  ],
+  [
+   20,
+   -8
+  ],
+  [
+   21,
+   -49
+  ],
+  [
+   22,
+   -33
+  ],
+  [
+   23,
+   -27
+  ],
+  [
+   24,
+   -33
+  ],
+  [
+   25,
+   -49
+  ],
+  [
+   26,
+   -43
+  ],
+  [
+   27,
+   -8
+  ],
+  [
+   28,
+   19
+  ],
+  [
+   29,
+   14
+  ],
+  [
+   30,
+   0
+  ],
+  [
+   31,
+   -8
+  ],
+  [
+   32,
+   14
+  ],
+  [
+   33,
+   24
+  ],
+  [
+   34,
+   -5
+  ],
+  [
+   35,
+   -27
+  ],
+  [
+   36,
+   -33
+  ],
+  [
+   37,
+   -19
+  ],
+  [
+   38,
+   -14
+  ],
+  [
+   39,
+   -35
+  ],
+  [
+   40,
+   -71
+  ],
+  [
+   41,
+   -65
+  ],
+  [
+   42,
+   -100
+  ],
+  [
+   43,
+   -65
+  ],
+  [
+   44,
+   -60
+  ],
+  [
+   45,
+   -16
+  ],
+  [
+   45.5,
+   -24
+  ],
+  [
+   46,
+   -27
+  ],
+  [
+   47,
+   -60
+  ],
+  [
+   48,
+   -76
+  ],
+  [
+   49,
+   -71
+  ],
+  [
+   50,
+   -54
+  ],
+  [
+   51,
+   -24
+  ],
+  [
+   52,
+   -41
+  ],
+  [
+   53,
+   -35
+  ],
+  [
+   54,
+   -60
+  ],
+  [
+   55,
+   -49
+  ],
+  [
+   56,
+   -49
+  ],
+  [
+   57,
+   -92
+  ],
+  [
+   58,
+   -71
+  ],
+  [
+   59,
+   -81
+  ],
+  [
+   60,
+   -27
+  ],
+  [
+   61,
+   -19
+  ],
+  [
+   62,
+   -14
+  ],
+  [
+   63,
+   3
+  ],
+  [
+   64,
+   22
+  ],
+  [
+   65,
+   87
+  ],
+  [
+   66,
+   71
+  ],
+  [
+   67,
+   68
+  ],
+  [
+   68,
+   22
+  ],
+  [
+   69,
+   11
+  ],
+  [
+   70,
+   -8
+  ],
+  [
+   71,
+   -22
+  ],
+  [
+   72,
+   -5
+  ],
+  [
+   73,
+   5
+  ],
+  [
+   74,
+   30
+  ],
+  [
+   75,
+   38
+  ],
+  [
+   76,
+   41
+  ],
+  [
+   77,
+   57
+  ],
+  [
+   78,
+   54
+  ],
+  [
+   79,
+   46
+  ],
+  [
+   80,
+   22
+  ],
+  [
+   81,
+   11
+  ],
+  [
+   82,
+   5
+  ],
+  [
+   83,
+   0
+  ],
+  [
+   84,
+   54
+  ],
+  [
+   85,
+   65
+  ],
+  [
+   86,
+   71
+  ],
+  [
+   87,
+   0
+  ],
+  [
+   88,
+   -5
+  ],
+  [
+   89,
+   5
+  ],
+  [
+   90,
+   38
+  ],
+  [
+   90.5,
+   8
+  ],
+  [
+   90.75,
+   0
+  ]
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "min": 7,
+   "team": "BAR",
+   "player": "Gabriel Jesus",
+   "assist": "João Cancelo"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 10,
+   "team": "ZAR",
+   "player": "Yussif Saidu",
+   "reason": "Foul"
+  },
+  {
+   "type": "goal",
+   "min": 12,
+   "team": "BAR",
+   "player": "Karim Adeyemi",
+   "assist": "João Cancelo"
+  },
+  {
+   "type": "goal",
+   "min": 42,
+   "team": "BAR",
+   "player": "Gabriel Jesus",
+   "assist": "João Cancelo"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 43,
+   "team": "ZAR",
+   "player": "Diego González",
+   "reason": "Dissent"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 45,
+   "team": "ZAR",
+   "player": "Ibai Gómez",
+   "reason": "Dissent"
+  },
+  {
+   "type": "added",
+   "min": 45,
+   "minutes": 3
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 48,
+   "team": "ZAR",
+   "player": "Jaime Tobajas",
+   "reason": "Dissent"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 63,
+   "team": "BAR",
+   "player": "Alejandro Balde",
+   "reason": "Foul"
+  },
+  {
+   "type": "card",
+   "card": "Red",
+   "min": 66,
+   "team": "BAR",
+   "player": "João Cancelo",
+   "reason": "Abusive language"
+  },
+  {
+   "type": "card",
+   "card": "Yellow",
+   "min": 69,
+   "team": "ZAR",
+   "player": "Iker Vadillo",
+   "reason": "Foul"
+  },
+  {
+   "type": "added",
+   "min": 90,
+   "minutes": 3
+  }
+ ],
+ "stats": {
+  "All": {
+   "BallPossesion": [
+    34,
+    66
+   ],
+   "expected_goals": [
+    "0.71",
+    "1.23"
+   ],
+   "total_shots": [
+    14,
+    9
+   ],
+   "ShotsOnTarget": [
+    3,
+    6
+   ],
+   "touches_opp_box": [
+    20,
+    23
+   ],
+   "big_chance": [
+    1,
+    3
+   ],
+   "big_chance_missed_title": [
+    1,
+    0
+   ],
+   "accurate_passes": [
+    "272 (82%)",
+    "622 (93%)"
+   ],
+   "yellow_cards": [
+    4,
+    1
+   ],
+   "corners": [
+    7,
+    5
+   ],
+   "ShotsOffTarget": [
+    9,
+    2
+   ],
+   "blocked_shots": [
+    2,
+    1
+   ],
+   "shots_woodwork": [
+    0,
+    0
+   ],
+   "shots_inside_box": [
+    6,
+    7
+   ],
+   "shots_outside_box": [
+    8,
+    2
+   ],
+   "expected_goals_open_play": [
+    "0.52",
+    "1.03"
+   ],
+   "expected_goals_set_play": [
+    "0.19",
+    "0.20"
+   ],
+   "expected_goals_non_penalty": [
+    "0.71",
+    "1.23"
+   ],
+   "expected_goals_on_target": [
+    "0.66",
+    "2.92"
+   ],
+   "passes": [
+    333,
+    667
+   ],
+   "own_half_passes": [
+    132,
+    189
+   ],
+   "opposition_half_passes": [
+    140,
+    433
+   ],
+   "long_balls_accurate": [
+    "27 (54%)",
+    "37 (65%)"
+   ],
+   "accurate_crosses": [
+    "5 (22%)",
+    "5 (28%)"
+   ],
+   "player_throws": [
+    20,
+    16
+   ],
+   "Offsides": [
+    1,
+    8
+   ],
+   "matchstats.headers.tackles": [
+    8,
+    10
+   ],
+   "interceptions": [
+    10,
+    3
+   ],
+   "shot_blocks": [
+    1,
+    2
+   ],
+   "clearances": [
+    21,
+    27
+   ],
+   "keeper_saves": [
+    3,
+    3
+   ],
+   "duel_won": [
+    28,
+    28
+   ],
+   "ground_duels_won": [
+    "23 (48%)",
+    "25 (52%)"
+   ],
+   "aerials_won": [
+    "5 (63%)",
+    "3 (38%)"
+   ],
+   "dribbles_succeeded": [
+    "1 (17%)",
+    "3 (38%)"
+   ],
+   "red_cards": [
+    0,
+    1
+   ],
+   "fouls": [
+    12,
+    14
+   ]
+  },
+  "FirstHalf": {
+   "BallPossesion": [
+    27,
+    73
+   ],
+   "expected_goals": [
+    "0.15",
+    "1.12"
+   ],
+   "total_shots": [
+    4,
+    6
+   ],
+   "ShotsOnTarget": [
+    1,
+    5
+   ],
+   "touches_opp_box": [
+    8,
+    15
+   ],
+   "big_chance": [
+    0,
+    3
+   ],
+   "big_chance_missed_title": [
+    0,
+    0
+   ],
+   "accurate_passes": [
+    "108 (78%)",
+    "362 (97%)"
+   ],
+   "yellow_cards": [
+    2,
+    0
+   ],
+   "corners": [
+    4,
+    4
+   ],
+   "ShotsOffTarget": [
+    2,
+    1
+   ],
+   "blocked_shots": [
+    1,
+    0
+   ],
+   "shots_woodwork": [
+    0,
+    0
+   ],
+   "shots_inside_box": [
+    2,
+    6
+   ],
+   "shots_outside_box": [
+    2,
+    0
+   ],
+   "expected_goals_open_play": [
+    "0.10",
+    "0.92"
+   ],
+   "expected_goals_set_play": [
+    "0.05",
+    "0.20"
+   ],
+   "expected_goals_non_penalty": [
+    "0.15",
+    "1.12"
+   ],
+   "expected_goals_on_target": [
+    "0.19",
+    "2.90"
+   ],
+   "passes": [
+    139,
+    375
+   ],
+   "own_half_passes": [
+    80,
+    75
+   ],
+   "opposition_half_passes": [
+    28,
+    287
+   ],
+   "long_balls_accurate": [
+    "14 (52%)",
+    "16 (84%)"
+   ],
+   "accurate_crosses": [
+    "1 (17%)",
+    "4 (25%)"
+   ],
+   "player_throws": [
+    13,
+    9
+   ],
+   "Offsides": [
+    1,
+    2
+   ],
+   "matchstats.headers.tackles": [
+    4,
+    7
+   ],
+   "interceptions": [
+    7,
+    3
+   ],
+   "shot_blocks": [
+    0,
+    1
+   ],
+   "clearances": [
+    16,
+    7
+   ],
+   "keeper_saves": [
+    2,
+    1
+   ],
+   "duel_won": [
+    15,
+    18
+   ],
+   "ground_duels_won": [
+    "12 (41%)",
+    "17 (59%)"
+   ],
+   "aerials_won": [
+    "3 (75%)",
+    "1 (25%)"
+   ],
+   "dribbles_succeeded": [
+    "0 (0%)",
+    "2 (50%)"
+   ],
+   "red_cards": [
+    0,
+    0
+   ],
+   "fouls": [
+    8,
+    8
+   ]
+  },
+  "SecondHalf": {
+   "BallPossesion": [
+    42,
+    58
+   ],
+   "expected_goals": [
+    "0.56",
+    "0.11"
+   ],
+   "total_shots": [
+    10,
+    3
+   ],
+   "ShotsOnTarget": [
+    2,
+    1
+   ],
+   "touches_opp_box": [
+    12,
+    8
+   ],
+   "big_chance": [
+    1,
+    0
+   ],
+   "big_chance_missed_title": [
+    1,
+    0
+   ],
+   "accurate_passes": [
+    "164 (85%)",
+    "260 (89%)"
+   ],
+   "yellow_cards": [
+    2,
+    1
+   ],
+   "corners": [
+    3,
+    1
+   ],
+   "ShotsOffTarget": [
+    7,
+    1
+   ],
+   "blocked_shots": [
+    1,
+    1
+   ],
+   "shots_woodwork": [
+    0,
+    0
+   ],
+   "shots_inside_box": [
+    4,
+    1
+   ],
+   "shots_outside_box": [
+    6,
+    2
+   ],
+   "expected_goals_open_play": [
+    "0.42",
+    "0.11"
+   ],
+   "expected_goals_set_play": [
+    "0.14",
+    "0.00"
+   ],
+   "expected_goals_non_penalty": [
+    "0.56",
+    "0.11"
+   ],
+   "expected_goals_on_target": [
+    "0.48",
+    "0.02"
+   ],
+   "passes": [
+    194,
+    292
+   ],
+   "own_half_passes": [
+    52,
+    114
+   ],
+   "opposition_half_passes": [
+    112,
+    146
+   ],
+   "long_balls_accurate": [
+    "13 (57%)",
+    "21 (55%)"
+   ],
+   "accurate_crosses": [
+    "4 (24%)",
+    "1 (50%)"
+   ],
+   "player_throws": [
+    7,
+    7
+   ],
+   "Offsides": [
+    0,
+    6
+   ],
+   "matchstats.headers.tackles": [
+    4,
+    3
+   ],
+   "interceptions": [
+    3,
+    0
+   ],
+   "shot_blocks": [
+    1,
+    1
+   ],
+   "clearances": [
+    5,
+    20
+   ],
+   "keeper_saves": [
+    1,
+    2
+   ],
+   "duel_won": [
+    13,
+    10
+   ],
+   "ground_duels_won": [
+    "11 (58%)",
+    "8 (42%)"
+   ],
+   "aerials_won": [
+    "2 (50%)",
+    "2 (50%)"
+   ],
+   "dribbles_succeeded": [
+    "1 (25%)",
+    "1 (25%)"
+   ],
+   "red_cards": [
+    0,
+    1
+   ],
+   "fouls": [
+    4,
+    6
+   ]
+  }
+ }
+}
